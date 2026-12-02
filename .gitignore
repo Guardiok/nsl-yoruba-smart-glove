@@ -1,0 +1,46 @@
+# Local builds, editor state and host-test executables
+.pio/
+.pioenvs/
+.piolibdeps/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.cache/
+build/
+dist/
+*.o
+*.elf
+*.map
+*.bin
+
+# Exact Edge Impulse export: local authorised use only; not public history
+lib/NSL_GLOVE_IMU_inferencing/
+lib/.sdk-import-*/
+
+# Downloaded source/rebuilt sensor data, never the small retained metadata
+data/source/
+data/generated/
+audio/generated/
+*.partial.zip
+
+# KiCad local, generated and editor-backup files
+*.kicad_prl
+*.lck
+*.bak
+*-backups/
+~$*
+.history/
+
+# Local authentication and environment material
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+.credentials/
+.git-credentials

@@ -1,0 +1,2 @@
+Copy of existing package training sample: training/p001/a.p001.t01.csv
+Use to configure CSV Wizard, not as an extra training sample.

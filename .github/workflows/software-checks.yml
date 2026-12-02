@@ -1,0 +1,32 @@
+name: Public resource and host checks
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  host-checks:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Verify uploaded-source and resource identities
+        run: python tools/verify_project.py
+      - name: Check codebook, audio, dataset metadata and retained results
+        run: python tools/check_repository.py
+      - name: Run host logic and mocked application tests
+        run: python tools/run_native_tests.py --sanitizers
+      - name: Recalculate recorded offline metrics
+        run: python tools/summarize_results.py
+
+# The licensed SDK is intentionally absent from public history.
+# This workflow does not train/execute the model, flash hardware or validate audio/power.

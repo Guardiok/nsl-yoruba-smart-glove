@@ -1,0 +1,8 @@
+block,n,correct,incorrect,capture_ids,classifier_mean_ms,request_to_display_mean_ms,overlaps_another_summary_row
+HELLO_post_familiarization,5,5,0,hello_s1_r07;hello_s1_r08;hello_s1_r09;hello_s1_r10;hello_s1_r11,194.9418,2139.5428,False
+Q_planned_first5,5,4,1,q_s1_r01;q_s1_r02;q_s1_r03;q_s1_r04;q_s1_r05,195.1424,2141.3862,True
+Q_additional,1,1,0,q_s1_r06,194.925,2138.279,True
+Q_all6,6,5,1,q_s1_r01;q_s1_r02;q_s1_r03;q_s1_r04;q_s1_r05;q_s1_r06,195.10616666666667,2140.8683333333333,True
+YES_confirmed,3,3,0,mixed_s1_r28;mixed_s1_r29;mixed_s1_r30,194.93433333333334,2137.645666666667,False
+Y_confirmed,7,7,0,mixed_s1_r31;mixed_s1_r32;mixed_s1_r33;mixed_s1_r34;mixed_s1_r35;mixed_s1_r36;mixed_s1_r37,194.9382857142857,2140.8634285714284,False
+Z_confirmed,1,1,0,mixed_s1_r25,194.937,2144.243,False

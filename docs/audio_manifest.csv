@@ -1,0 +1,36 @@
+Track,Relative path,Source label,Display / recording prompt,Entry type,Review status
+1,mp3/0001.mp3,a,A,letter,Project-supplied recording; identity from user-confirmed order; independent linguistic review not performed
+2,mp3/0002.mp3,b,B,letter,Project-supplied recording; identity from user-confirmed order; independent linguistic review not performed
+3,mp3/0003.mp3,d,D,letter,Project-supplied recording; identity from user-confirmed order; independent linguistic review not performed
+4,mp3/0004.mp3,e,E,letter,Project-supplied recording; identity from user-confirmed order; independent linguistic review not performed
+5,mp3/0005.mp3,c,Ẹ,letter,Project-supplied recording; identity from user-confirmed order; independent linguistic review not performed
+6,mp3/0006.mp3,f,F,letter,Project-supplied recording; identity from user-confirmed order; independent linguistic review not performed
+7,mp3/0007.mp3,g,G,letter,Project-supplied recording; identity from user-confirmed order; independent linguistic review not performed
+8,mp3/0008.mp3,q,Gb,letter,Project-supplied recording; identity from user-confirmed order; independent linguistic review not performed
+9,mp3/0009.mp3,h,H,letter,Project-supplied recording; identity from user-confirmed order; independent linguistic review not performed
+10,mp3/0010.mp3,i,I,letter,Project-supplied recording; identity from user-confirmed order; independent linguistic review not performed
+11,mp3/0011.mp3,j,J,letter,Project-supplied recording; identity from user-confirmed order; independent linguistic review not performed
+12,mp3/0012.mp3,k,K,letter,Project-supplied recording; identity from user-confirmed order; independent linguistic review not performed
+13,mp3/0013.mp3,l,L,letter,Project-supplied recording; identity from user-confirmed order; independent linguistic review not performed
+14,mp3/0014.mp3,m,M,letter,Project-supplied recording; identity from user-confirmed order; independent linguistic review not performed
+15,mp3/0015.mp3,n,N,letter,Project-supplied recording; identity from user-confirmed order; independent linguistic review not performed
+16,mp3/0016.mp3,o,O,letter,Project-supplied recording; identity from user-confirmed order; independent linguistic review not performed
+17,mp3/0017.mp3,x,Ọ,letter,Project-supplied recording; identity from user-confirmed order; independent linguistic review not performed
+18,mp3/0018.mp3,p,P,letter,Project-supplied recording; identity from user-confirmed order; independent linguistic review not performed
+19,mp3/0019.mp3,r,R,letter,Project-supplied recording; identity from user-confirmed order; independent linguistic review not performed
+20,mp3/0020.mp3,s,S,letter,Project-supplied recording; identity from user-confirmed order; independent linguistic review not performed
+21,mp3/0021.mp3,z,Ṣ,letter,Project-supplied recording; identity from user-confirmed order; independent linguistic review not performed
+22,mp3/0022.mp3,t,T,letter,Project-supplied recording; identity from user-confirmed order; independent linguistic review not performed
+23,mp3/0023.mp3,u,U,letter,Project-supplied recording; identity from user-confirmed order; independent linguistic review not performed
+24,mp3/0024.mp3,w,W,letter,Project-supplied recording; identity from user-confirmed order; independent linguistic review not performed
+25,mp3/0025.mp3,y,Y,letter,Project-supplied recording; identity from user-confirmed order; independent linguistic review not performed
+26,mp3/0026.mp3,good,Ó dára,word,Project-supplied recording; identity from user-confirmed order; independent linguistic review not performed
+27,mp3/0027.mp3,goodbye,Ó dàbọ̀,word,Project-supplied recording; identity from user-confirmed order; independent linguistic review not performed
+28,mp3/0028.mp3,hello,Báwo ni?,word,Project-supplied recording; identity from user-confirmed order; independent linguistic review not performed
+29,mp3/0029.mp3,hungry,Ebi ń pa mí,word,Project-supplied recording; identity from user-confirmed order; independent linguistic review not performed
+30,mp3/0030.mp3,me,Èmi,word,Project-supplied recording; identity from user-confirmed order; independent linguistic review not performed
+31,mp3/0031.mp3,no,Rárá,word,Project-supplied recording; identity from user-confirmed order; independent linguistic review not performed
+32,mp3/0032.mp3,please,Ẹ jọ̀wọ́,word,Project-supplied recording; identity from user-confirmed order; independent linguistic review not performed
+33,mp3/0033.mp3,sorry,Ẹ má bínú,word,Project-supplied recording; identity from user-confirmed order; independent linguistic review not performed
+34,mp3/0034.mp3,yes,Bẹ́ẹ̀ ni,word,Project-supplied recording; identity from user-confirmed order; independent linguistic review not performed
+35,mp3/0035.mp3,you,Ìwọ,word,Project-supplied recording; identity from user-confirmed order; independent linguistic review not performed

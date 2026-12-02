@@ -1,0 +1,27 @@
+{
+  "source_archive": "NSL_Glove_Manual_Demo_Vol25_v1.zip",
+  "source_archive_bytes": 31277440,
+  "source_archive_md5": "de6faffa217e44678ccece4e2dd15de1",
+  "source_archive_sha256": "99bda0b13c8f8efa12f1707470bc3e1cf875deb0e5c348d20b51ed2d88f51743",
+  "application_and_platformio_preserved_exactly": true,
+  "current_configuration": {
+    "capture_gpio": 14,
+    "startup_audio_enabled": true,
+    "startup_volume": 30,
+    "max_volume": 30,
+    "model_project_id": 1169448,
+    "labels": 36,
+    "samples": 150,
+    "axes": 16,
+    "sample_frequency_hz": 100
+  },
+  "user_confirmed_keep_uploaded_volume30": true,
+  "stale_archive_comments_and_ui_not_used_as_configuration_authority": true,
+  "tests_updated_for_pin_and_volume": true,
+  "old_precompiled_images_and_old_validation_claims_excluded": true,
+  "model_export_not_in_public_git_history": "Subscription-specific file notices; import exact supplied SDK locally if authorised. No licence headers removed or re-licensed.",
+  "raw_dataset_not_bundled": "Rebuild from the attributed public CC BY4.0 source using included scripts.",
+  "full_report_not_included": true,
+  "sdk_expected_files": 1336,
+  "external_repo_created": false
+}

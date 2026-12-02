@@ -1,0 +1,19 @@
+{
+  "initial_gap_threshold_ms": 100,
+  "issue": "Two original 1500-row recordings had a 69.9 ms gap at data row 1351, merging their last two trials under the initial 100 ms threshold.",
+  "affected_sources": [
+    "007/x.csv",
+    "023/a.csv"
+  ],
+  "observed_short_boundary_gaps_ms": [
+    69.9152946472168,
+    69.89192962646484
+  ],
+  "maximum_other_within_trial_gap_ms_from_initial_full_audit": 30.673503875732422,
+  "final_global_gap_threshold_ms": 50,
+  "resolution": "Re-audited all 900 selected files at a global 50 ms threshold: every file yielded 10 segments of exactly 150 rows; 9000 trials accepted, no exclusions. No source sensor rows were cut, padded or interpolated.",
+  "final_accepted_trials": 9000,
+  "final_excluded_segments": 0,
+  "final_minimum_inter_trial_gap_ms": 69.89192962646484,
+  "final_maximum_within_trial_gap_ms": 30.673503875732422
+}

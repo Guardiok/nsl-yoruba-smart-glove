@@ -1,0 +1,222 @@
+[
+  {
+    "source": "25-11-2026 02.31(2).mp3",
+    "duration_s": 3.888,
+    "sample_rate": 48000,
+    "channels": 2,
+    "codec": "mp3",
+    "bit_rate": "96000",
+    "sha256": "34df25d625c9a1e32bbea24212c93cbb3a055746b80c191b0f379aec5c277deb",
+    "tags": {}
+  },
+  {
+    "source": "25-11-2026 02.32(2).mp3",
+    "duration_s": 2.328,
+    "sample_rate": 48000,
+    "channels": 2,
+    "codec": "mp3",
+    "bit_rate": "96000",
+    "sha256": "29cb80a751ee8501baff512c2b519350ee6e453042a944d0c2def8f220328390",
+    "tags": {}
+  },
+  {
+    "source": "25-11-2026 02.32(3).mp3",
+    "duration_s": 2.448,
+    "sample_rate": 48000,
+    "channels": 2,
+    "codec": "mp3",
+    "bit_rate": "96000",
+    "sha256": "6ef5de8f0812514c3044a3b325376ee5a3034c739daae3affc5d66cf1e6208b3",
+    "tags": {}
+  },
+  {
+    "source": "25-11-2026 02.32(4).mp3",
+    "duration_s": 2.808,
+    "sample_rate": 48000,
+    "channels": 2,
+    "codec": "mp3",
+    "bit_rate": "96000",
+    "sha256": "d7d9328c367ca21d68168d6d737deb5c66106c8f4718ecf41752e626f2ed2ff5",
+    "tags": {}
+  },
+  {
+    "source": "25-11-2026 02.32(5).mp3",
+    "duration_s": 2.664,
+    "sample_rate": 48000,
+    "channels": 2,
+    "codec": "mp3",
+    "bit_rate": "96000",
+    "sha256": "34e676f46505e081369485b602e8217aa52137415ec45e1286433669b4eaaf84",
+    "tags": {}
+  },
+  {
+    "source": "25-11-2026 02.32(6).mp3",
+    "duration_s": 3.336,
+    "sample_rate": 48000,
+    "channels": 2,
+    "codec": "mp3",
+    "bit_rate": "96000",
+    "sha256": "93b5d39e34431c3fa89db3fc1648eec39bfd19215e2a7727888a10f237a386df",
+    "tags": {}
+  },
+  {
+    "source": "25-11-2026 02.32.mp3",
+    "duration_s": 2.688,
+    "sample_rate": 48000,
+    "channels": 2,
+    "codec": "mp3",
+    "bit_rate": "96000",
+    "sha256": "109971a95a7d6891525a65ead81e7f088dad565332f8a2bd47305a7e40757386",
+    "tags": {}
+  },
+  {
+    "source": "25-11-2026 02.33(2).mp3",
+    "duration_s": 2.448,
+    "sample_rate": 48000,
+    "channels": 2,
+    "codec": "mp3",
+    "bit_rate": "96000",
+    "sha256": "519adb4c575bc9992f3449eec5b899bd6c959eb90654c4685e5b97d5012b1b09",
+    "tags": {}
+  },
+  {
+    "source": "25-11-2026 02.33.mp3",
+    "duration_s": 2.856,
+    "sample_rate": 48000,
+    "channels": 2,
+    "codec": "mp3",
+    "bit_rate": "96000",
+    "sha256": "8381511c1235122f8bdebf4521101bc7fac1bdedd265a32137641c14e9810644",
+    "tags": {}
+  },
+  {
+    "source": "25-11-2026 02.34.mp3",
+    "duration_s": 3.672,
+    "sample_rate": 48000,
+    "channels": 2,
+    "codec": "mp3",
+    "bit_rate": "96000",
+    "sha256": "92f85492c2151ec818084f3f505e9ea8adc2c205328f634aa71bbb9887635ac9",
+    "tags": {}
+  },
+  {
+    "source": "25-11-2026 02.37(2).mp3",
+    "duration_s": 2.856,
+    "sample_rate": 48000,
+    "channels": 2,
+    "codec": "mp3",
+    "bit_rate": "96000",
+    "sha256": "db6e2fadb6fdbc2ae87936b65e29b9595e499b5f744c7a3eb16e2aff529b8a54",
+    "tags": {}
+  },
+  {
+    "source": "25-11-2026 02.37(3).mp3",
+    "duration_s": 2.64,
+    "sample_rate": 48000,
+    "channels": 2,
+    "codec": "mp3",
+    "bit_rate": "96000",
+    "sha256": "f8ca0b20607fb921096454ceaf78016bf070d0513f9bd6bda454df5bbec35d7b",
+    "tags": {}
+  },
+  {
+    "source": "25-11-2026 02.37(4).mp3",
+    "duration_s": 2.232,
+    "sample_rate": 48000,
+    "channels": 2,
+    "codec": "mp3",
+    "bit_rate": "96000",
+    "sha256": "4412121c1afb5833da9186d1d1e6f55ff9decbd2b6dca1bb519b5d83c45ffb1f",
+    "tags": {}
+  },
+  {
+    "source": "25-11-2026 02.37(5).mp3",
+    "duration_s": 2.184,
+    "sample_rate": 48000,
+    "channels": 2,
+    "codec": "mp3",
+    "bit_rate": "96000",
+    "sha256": "6f7632a494b1796029f589472f577fd2f7fb2e072d9bcc0766cc03dd1a4431ba",
+    "tags": {}
+  },
+  {
+    "source": "25-11-2026 02.37(6).mp3",
+    "duration_s": 2.304,
+    "sample_rate": 48000,
+    "channels": 2,
+    "codec": "mp3",
+    "bit_rate": "96000",
+    "sha256": "45749f3cda00af8b79fe73e1fcdb36b80dbf1d581365cc4dc0e42bd9fd795038",
+    "tags": {}
+  },
+  {
+    "source": "25-11-2026 02.37(7).mp3",
+    "duration_s": 2.568,
+    "sample_rate": 48000,
+    "channels": 2,
+    "codec": "mp3",
+    "bit_rate": "96000",
+    "sha256": "b0b8aa0f3ab2445c6e4083d1632643620d546aac233aa8652c8de07bd821084e",
+    "tags": {}
+  },
+  {
+    "source": "25-11-2026 02.37.mp3",
+    "duration_s": 2.928,
+    "sample_rate": 48000,
+    "channels": 2,
+    "codec": "mp3",
+    "bit_rate": "96000",
+    "sha256": "323389f93cf2fa43f2d61f41662fdc70d208a0f73039d1b6fbecd5679d732d58",
+    "tags": {}
+  },
+  {
+    "source": "25-11-2026 02.38(2).mp3",
+    "duration_s": 2.088,
+    "sample_rate": 48000,
+    "channels": 2,
+    "codec": "mp3",
+    "bit_rate": "96000",
+    "sha256": "4872240a2b541a5924a62462077ed11a5f09179bc2b08a6034ea2f4ef245dac6",
+    "tags": {}
+  },
+  {
+    "source": "25-11-2026 02.38(3).mp3",
+    "duration_s": 3.096,
+    "sample_rate": 48000,
+    "channels": 2,
+    "codec": "mp3",
+    "bit_rate": "96000",
+    "sha256": "3cd3270fe67f435a8f47c9a96f35ed74524b6c8ef7f9faee29620471a5a30402",
+    "tags": {}
+  },
+  {
+    "source": "25-11-2026 02.38(4).mp3",
+    "duration_s": 2.496,
+    "sample_rate": 48000,
+    "channels": 2,
+    "codec": "mp3",
+    "bit_rate": "96000",
+    "sha256": "87ecf707c06218f93712ef561e7c06ddc20fdc4aa55552771b54de8981c2abf1",
+    "tags": {}
+  },
+  {
+    "source": "25-11-2026 02.38(5).mp3",
+    "duration_s": 23.664,
+    "sample_rate": 48000,
+    "channels": 2,
+    "codec": "mp3",
+    "bit_rate": "96000",
+    "sha256": "a9d59ea1b1d2c7c74eeccabb4528e2cb75726e41a990d7f92480822ead331d20",
+    "tags": {}
+  },
+  {
+    "source": "25-11-2026 02.38.mp3",
+    "duration_s": 3.312,
+    "sample_rate": 48000,
+    "channels": 2,
+    "codec": "mp3",
+    "bit_rate": "96000",
+    "sha256": "98b271f5c57eb19360b5a260a384400a2b43595e11356fc8841fd741c1547c6b",
+    "tags": {}
+  }
+]

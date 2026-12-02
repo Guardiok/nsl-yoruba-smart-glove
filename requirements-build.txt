@@ -1,0 +1,2 @@
+# Python dependencies for PlatformIO compilation; tests/resource checks use stdlib.
+platformio==6.2.0

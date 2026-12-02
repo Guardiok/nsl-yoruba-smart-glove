@@ -1,0 +1,237 @@
+{
+  "scope": "Standalone review of supplied IMU36 limited live demonstration logs, not an edit of the formal manuscript/workbook",
+  "sources": [
+    {
+      "file": "RUNTIME CPU 240MHz loop.txt",
+      "bytes": 12948,
+      "sha256": "481c894a53216ea38fd0690003ef66921985b01ed97757d07999eb94a66e75b8",
+      "complete_records": 11,
+      "segments": 1,
+      "fault_lines": []
+    },
+    {
+      "file": "testingQ.txt",
+      "bytes": 8645,
+      "sha256": "1302d65f7d20802f084898eb76ce736c728d552115b7081f779db5213948e65a",
+      "complete_records": 6,
+      "segments": 1,
+      "fault_lines": []
+    },
+    {
+      "file": "testing for yes and z.txt",
+      "bytes": 27430,
+      "sha256": "06feefd4f16e72b7eaa83725215734b699ba35d5eb7c53db2bbc7452839ef792",
+      "complete_records": 22,
+      "segments": 2,
+      "fault_lines": []
+    }
+  ],
+  "raw_complete_record_occurrences": 39,
+  "unique_complete_records": 33,
+  "exact_duplicate_occurrences_excluded": [
+    {
+      "source_file": "testing for yes and z.txt",
+      "segment": 2,
+      "run": 1,
+      "duplicate_of_capture_id": "q_s1_r01",
+      "verified_same_all36scores_hashes_timings_window_heap": true
+    },
+    {
+      "source_file": "testing for yes and z.txt",
+      "segment": 2,
+      "run": 2,
+      "duplicate_of_capture_id": "q_s1_r02",
+      "verified_same_all36scores_hashes_timings_window_heap": true
+    },
+    {
+      "source_file": "testing for yes and z.txt",
+      "segment": 2,
+      "run": 3,
+      "duplicate_of_capture_id": "q_s1_r03",
+      "verified_same_all36scores_hashes_timings_window_heap": true
+    },
+    {
+      "source_file": "testing for yes and z.txt",
+      "segment": 2,
+      "run": 4,
+      "duplicate_of_capture_id": "q_s1_r04",
+      "verified_same_all36scores_hashes_timings_window_heap": true
+    },
+    {
+      "source_file": "testing for yes and z.txt",
+      "segment": 2,
+      "run": 5,
+      "duplicate_of_capture_id": "q_s1_r05",
+      "verified_same_all36scores_hashes_timings_window_heap": true
+    },
+    {
+      "source_file": "testing for yes and z.txt",
+      "segment": 2,
+      "run": 6,
+      "duplicate_of_capture_id": "q_s1_r06",
+      "verified_same_all36scores_hashes_timings_window_heap": true
+    }
+  ],
+  "partial_leading_tail": [
+    {
+      "source": "testing for yes and z.txt",
+      "score_lines": [
+        "  x=0.003906",
+        "  y=0.007812",
+        "  yes=0.128906",
+        "  you=0.015625",
+        "  z=0.003906"
+      ],
+      "counted_as_complete_capture": false,
+      "assigned_a_run_or_intended_label": false
+    }
+  ],
+  "confirmed_target_records": 22,
+  "practice_or_unlabelled_records_not_scored": 11,
+  "no_pooled_or_all36_accuracy_calculated": true,
+  "all33_valid_captures_included_for_timing_even_if_practice_wrong_or_unlabelled": true,
+  "all36score_tables_checked": true,
+  "no_confidence_threshold_or_rejection_applied": true,
+  "timing_all33_ms": {
+    "n": 33,
+    "run_wall_ms": {
+      "mean": 194.9751515151515,
+      "median": 194.937,
+      "min": 194.908,
+      "max": 196.014
+    },
+    "sdk_dsp_ms": {
+      "mean": 5.198515151515151,
+      "median": 5.187,
+      "min": 5.181,
+      "max": 5.432
+    },
+    "sdk_nn_ms": {
+      "mean": 189.26506060606062,
+      "median": 189.245,
+      "min": 189.202,
+      "max": 190.019
+    },
+    "request_to_arm_ms": {
+      "mean": 97.8299393939394,
+      "median": 97.688,
+      "min": 97.454,
+      "max": 99.476
+    },
+    "arm_to_settle_done_ms": {
+      "mean": 149.22948484848484,
+      "median": 149.458,
+      "min": 145.12,
+      "max": 152.484
+    },
+    "settle_done_to_first_ms": {
+      "mean": 10.0,
+      "median": 10.0,
+      "min": 10.0,
+      "max": 10.0
+    },
+    "window_span_ms": {
+      "mean": 1490.0,
+      "median": 1490.0,
+      "min": 1490.0,
+      "max": 1490.0
+    },
+    "request_to_first_ms": {
+      "mean": 257.05942424242426,
+      "median": 256.912,
+      "min": 252.813,
+      "max": 261.813
+    },
+    "request_to_model_done_ms": {
+      "mean": 2040.944,
+      "median": 2041.243,
+      "min": 2037.198,
+      "max": 2045.287
+    },
+    "request_to_display_done_ms": {
+      "mean": 2140.0524848484847,
+      "median": 2140.313,
+      "min": 2136.243,
+      "max": 2144.38
+    }
+  },
+  "blocks": [
+    {
+      "block": "HELLO_post_familiarization",
+      "n": 5,
+      "correct": 5,
+      "incorrect": 0,
+      "capture_ids": "hello_s1_r07;hello_s1_r08;hello_s1_r09;hello_s1_r10;hello_s1_r11",
+      "classifier_mean_ms": 194.9418,
+      "request_to_display_mean_ms": 2139.5428,
+      "overlaps_another_summary_row": false
+    },
+    {
+      "block": "Q_planned_first5",
+      "n": 5,
+      "correct": 4,
+      "incorrect": 1,
+      "capture_ids": "q_s1_r01;q_s1_r02;q_s1_r03;q_s1_r04;q_s1_r05",
+      "classifier_mean_ms": 195.1424,
+      "request_to_display_mean_ms": 2141.3862,
+      "overlaps_another_summary_row": true
+    },
+    {
+      "block": "Q_additional",
+      "n": 1,
+      "correct": 1,
+      "incorrect": 0,
+      "capture_ids": "q_s1_r06",
+      "classifier_mean_ms": 194.925,
+      "request_to_display_mean_ms": 2138.279,
+      "overlaps_another_summary_row": true
+    },
+    {
+      "block": "Q_all6",
+      "n": 6,
+      "correct": 5,
+      "incorrect": 1,
+      "capture_ids": "q_s1_r01;q_s1_r02;q_s1_r03;q_s1_r04;q_s1_r05;q_s1_r06",
+      "classifier_mean_ms": 195.10616666666667,
+      "request_to_display_mean_ms": 2140.8683333333333,
+      "overlaps_another_summary_row": true
+    },
+    {
+      "block": "YES_confirmed",
+      "n": 3,
+      "correct": 3,
+      "incorrect": 0,
+      "capture_ids": "mixed_s1_r28;mixed_s1_r29;mixed_s1_r30",
+      "classifier_mean_ms": 194.93433333333334,
+      "request_to_display_mean_ms": 2137.645666666667,
+      "overlaps_another_summary_row": false
+    },
+    {
+      "block": "Y_confirmed",
+      "n": 7,
+      "correct": 7,
+      "incorrect": 0,
+      "capture_ids": "mixed_s1_r31;mixed_s1_r32;mixed_s1_r33;mixed_s1_r34;mixed_s1_r35;mixed_s1_r36;mixed_s1_r37",
+      "classifier_mean_ms": 194.9382857142857,
+      "request_to_display_mean_ms": 2140.8634285714284,
+      "overlaps_another_summary_row": false
+    },
+    {
+      "block": "Z_confirmed",
+      "n": 1,
+      "correct": 1,
+      "incorrect": 0,
+      "capture_ids": "mixed_s1_r25",
+      "classifier_mean_ms": 194.937,
+      "request_to_display_mean_ms": 2144.243,
+      "overlaps_another_summary_row": false
+    }
+  ],
+  "runtime_evidence": "Q log and post-reset combined log report project1169448,36labels,16axes,150samples,2400inputs,10msinterval,CPU240MHz,ESP_NN1,baselinebuild,main.cppsize-optimizationmacro",
+  "ROM_banner_is_not_a_test_date": true,
+  "test_dates_not_reconstructed": true,
+  "audio_OFF_no_speech_latency": true,
+  "no_sign_onset_instrumentation": true,
+  "gesture_labels_user_confirmed_not_video_verified": true,
+  "formal_report_workbook_firmware_model_settings_changed": false
+}

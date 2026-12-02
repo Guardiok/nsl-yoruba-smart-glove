@@ -1,0 +1,290 @@
+{
+  "source_file": "uploads/ei-nsl_glove_imu-classifier-model-evaluation-metrics-json-file-model.3(1).json",
+  "source_sha256": "8e0a88b69ef842ffe0ba053d06eaef84c7f500aa63623bb42193ce6576434f06",
+  "export_format_version": 6,
+  "validation_section_identical_to_previous_export": true,
+  "class_names": [
+    "a",
+    "b",
+    "c",
+    "d",
+    "e",
+    "f",
+    "g",
+    "good",
+    "goodbye",
+    "h",
+    "hello",
+    "hungry",
+    "i",
+    "j",
+    "k",
+    "l",
+    "m",
+    "me",
+    "n",
+    "no",
+    "o",
+    "p",
+    "please",
+    "q",
+    "r",
+    "s",
+    "sorry",
+    "t",
+    "u",
+    "v",
+    "w",
+    "x",
+    "y",
+    "yes",
+    "you",
+    "z"
+  ],
+  "metrics": {
+    "validation": {
+      "float32": {
+        "support": 1440,
+        "correct": 700,
+        "errors": 740,
+        "accuracy_percent": 48.611111111111114,
+        "macro_f1_percent": 47.38414747649389,
+        "weighted_f1_percent": 46.682764213300764,
+        "loss_reported": 1.5379959539269945,
+        "roc_auc_reported_not_accuracy": 0.922287045375438,
+        "groups": {
+          "letters_except_j_z": {
+            "evaluation": "validation",
+            "variant": "float32",
+            "group": "letters_except_j_z",
+            "class_count": 24,
+            "support": 968,
+            "correct": 275,
+            "errors": 693,
+            "pooled_true_group_accuracy_percent": 28.40909090909091
+          },
+          "j_and_z": {
+            "evaluation": "validation",
+            "variant": "float32",
+            "group": "j_and_z",
+            "class_count": 2,
+            "support": 80,
+            "correct": 80,
+            "errors": 0,
+            "pooled_true_group_accuracy_percent": 100.0
+          },
+          "ten_words": {
+            "evaluation": "validation",
+            "variant": "float32",
+            "group": "ten_words",
+            "class_count": 10,
+            "support": 392,
+            "correct": 345,
+            "errors": 47,
+            "pooled_true_group_accuracy_percent": 88.01020408163265
+          }
+        },
+        "zero_recall_classes": [
+          "a",
+          "f",
+          "m",
+          "r",
+          "s",
+          "t"
+        ]
+      },
+      "int8": {
+        "support": 1440,
+        "correct": 694,
+        "errors": 746,
+        "accuracy_percent": 48.19444444444444,
+        "macro_f1_percent": 46.648404522075445,
+        "weighted_f1_percent": 46.038424506604436,
+        "loss_reported": 1.549545964672011,
+        "roc_auc_reported_not_accuracy": 0.9208393067716778,
+        "groups": {
+          "letters_except_j_z": {
+            "evaluation": "validation",
+            "variant": "int8",
+            "group": "letters_except_j_z",
+            "class_count": 24,
+            "support": 968,
+            "correct": 267,
+            "errors": 701,
+            "pooled_true_group_accuracy_percent": 27.582644628099175
+          },
+          "j_and_z": {
+            "evaluation": "validation",
+            "variant": "int8",
+            "group": "j_and_z",
+            "class_count": 2,
+            "support": 80,
+            "correct": 80,
+            "errors": 0,
+            "pooled_true_group_accuracy_percent": 100.0
+          },
+          "ten_words": {
+            "evaluation": "validation",
+            "variant": "int8",
+            "group": "ten_words",
+            "class_count": 10,
+            "support": 392,
+            "correct": 347,
+            "errors": 45,
+            "pooled_true_group_accuracy_percent": 88.5204081632653
+          }
+        },
+        "zero_recall_classes": [
+          "a",
+          "f",
+          "m",
+          "o",
+          "r",
+          "s",
+          "t",
+          "y"
+        ]
+      }
+    },
+    "test": {
+      "float32": {
+        "support": 1800,
+        "correct": 703,
+        "errors": 1097,
+        "accuracy_percent": 39.05555555555556,
+        "macro_f1_percent": 37.88251244355372,
+        "weighted_f1_percent": 37.88251244355372,
+        "loss_reported": 2.02007345131406,
+        "roc_auc_reported_not_accuracy": 0.8908920634920635,
+        "groups": {
+          "letters_except_j_z": {
+            "evaluation": "test",
+            "variant": "float32",
+            "group": "letters_except_j_z",
+            "class_count": 24,
+            "support": 1200,
+            "correct": 242,
+            "errors": 958,
+            "pooled_true_group_accuracy_percent": 20.166666666666668
+          },
+          "j_and_z": {
+            "evaluation": "test",
+            "variant": "float32",
+            "group": "j_and_z",
+            "class_count": 2,
+            "support": 100,
+            "correct": 85,
+            "errors": 15,
+            "pooled_true_group_accuracy_percent": 85.0
+          },
+          "ten_words": {
+            "evaluation": "test",
+            "variant": "float32",
+            "group": "ten_words",
+            "class_count": 10,
+            "support": 500,
+            "correct": 376,
+            "errors": 124,
+            "pooled_true_group_accuracy_percent": 75.2
+          }
+        },
+        "zero_recall_classes": [
+          "a",
+          "b",
+          "f",
+          "k",
+          "m",
+          "o",
+          "r",
+          "s",
+          "x",
+          "y"
+        ]
+      },
+      "int8": {
+        "support": 1800,
+        "correct": 696,
+        "errors": 1104,
+        "accuracy_percent": 38.666666666666664,
+        "macro_f1_percent": 37.37021904741414,
+        "weighted_f1_percent": 37.37021904741414,
+        "loss_reported": 2.586296353394028,
+        "roc_auc_reported_not_accuracy": 0.884963492063492,
+        "groups": {
+          "letters_except_j_z": {
+            "evaluation": "test",
+            "variant": "int8",
+            "group": "letters_except_j_z",
+            "class_count": 24,
+            "support": 1200,
+            "correct": 236,
+            "errors": 964,
+            "pooled_true_group_accuracy_percent": 19.666666666666668
+          },
+          "j_and_z": {
+            "evaluation": "test",
+            "variant": "int8",
+            "group": "j_and_z",
+            "class_count": 2,
+            "support": 100,
+            "correct": 85,
+            "errors": 15,
+            "pooled_true_group_accuracy_percent": 85.0
+          },
+          "ten_words": {
+            "evaluation": "test",
+            "variant": "int8",
+            "group": "ten_words",
+            "class_count": 10,
+            "support": 500,
+            "correct": 375,
+            "errors": 125,
+            "pooled_true_group_accuracy_percent": 75.0
+          }
+        },
+        "zero_recall_classes": [
+          "a",
+          "b",
+          "f",
+          "k",
+          "m",
+          "o",
+          "r",
+          "s",
+          "y"
+        ]
+      }
+    }
+  },
+  "int8_test_minus_validation_percentage_points": -9.527777777777779,
+  "int8_test_minus_float32_test_percentage_points": -0.38888888888889284,
+  "int8_test_static_letter_error_share_percent": 87.31884057971014,
+  "cohort_membership": "The export has no per-sample participant IDs. Test support 1,800 / 50 per class matches the prepared Test category; participant separation depends on preserving the supplied split.",
+  "grouped_analysis": "Every subgroup retains all 36 model outputs. Letter/word groups are not verified per-window static/dynamic annotations. This is not a reduced-vocabulary model result.",
+  "screenshot_image_7": {
+    "project_id_visible": "1088804",
+    "features_visible": 3150,
+    "output_classes_visible": 40,
+    "accuracy_percent_displayed": 76.5,
+    "loss_displayed": 3.02,
+    "evaluation_scope": "validation",
+    "editor_layers_visible": [
+      "Dense 20",
+      "Dense 10"
+    ],
+    "validation_size_percent_visible": 20,
+    "metadata_split_key_visible": "",
+    "model_variant_not_established_by_int8_profiling_checkbox": true,
+    "caveat": "Different project/configuration from the 36-class metrics. The editable architecture diagram alone does not establish the recipe of the completed run; do not transfer the earlier SDK LSTM architecture to this result."
+  },
+  "unverified": [
+    "architecture and dropout used by this finished run",
+    "actual epoch count and training curves",
+    "per-sample Test participant IDs",
+    "actual new deployment model and resource profile",
+    "live physical-glove recognition and end-to-end audio/latency"
+  ],
+  "next_step": "Do not request another Test run or tune iteratively on this Test result. If proceeding with the limited demo, obtain the actual new 2400-input/36-output C++/Arduino export and review it before adapting existing PlatformIO code; then collect labelled live trials.",
+  "audit": "PASS: both splits, both variants, all 144 class reports and overall/macro/weighted F1 checked against matrices; all Test classes have 50 samples.",
+  "report_workbook_and_firmware_changed": false
+}

@@ -1,0 +1,13 @@
+{
+  "status": "PASS",
+  "capture_gpio": 14,
+  "startup_volume": 30,
+  "codebook_entries": 36,
+  "verified_recordings": 35,
+  "dataset_trials": 9000,
+  "prepared_training": 7200,
+  "prepared_test": 1800,
+  "int8_test_correct": 696,
+  "python_files_parsed": 16,
+  "scope": "Public resource consistency only; no hardware flash, new training or live experiment."
+}

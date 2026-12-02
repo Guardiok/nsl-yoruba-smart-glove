@@ -1,0 +1,40 @@
+{
+  "method": "Deterministic SHA256 participant ranking; no trial-level random split",
+  "salt": "DUASL_IMU36_subject_split_v1",
+  "reference_subjects_kept_in_training": [
+    "001",
+    "008"
+  ],
+  "reference_reason": "001 and 008 source examples had already been inspected/used in integration checks.",
+  "training_subjects": [
+    "001",
+    "003",
+    "005",
+    "006",
+    "007",
+    "008",
+    "009",
+    "011",
+    "012",
+    "013",
+    "014",
+    "015",
+    "016",
+    "017",
+    "018",
+    "019",
+    "020",
+    "022",
+    "023",
+    "024"
+  ],
+  "testing_subjects": [
+    "002",
+    "004",
+    "010",
+    "021",
+    "025"
+  ],
+  "original_project_split_reproduced": false,
+  "note": "This is a newly defined source-data split, not the unknown original Edge Impulse split. Internal validation is not automatically subject-disjoint."
+}

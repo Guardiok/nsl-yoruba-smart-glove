@@ -1,0 +1,16 @@
+{
+  "src/AudioPlayer.h": "258b0b1acb16a367c9164499483637b593fd4c19b94fa027c15c0d22acadfb9e",
+  "src/ButtonControl.h": "4a54592c6de7f6fc9476bc09043522de5671636c8cab774a8cb86f3cc53a5406",
+  "src/ChunkedOled.h": "3fa879bea9eec4a7e74d52304c0588b3a0479a57a66b183162ba08d7f0033bbd",
+  "src/Codebook.h": "a3ab24a31d872f7b6c6a78e085b8f596b39666f46e536d81994b088c3362b6db",
+  "src/Config.h": "6b71066551d31a458230d9b5fa47398f7cc0cb2fff2fa9e0513e741f20ace0da",
+  "src/GloveImu.h": "80395da049813ef2901720ce61cdd36d550aed6b6e4274cb280671589e38b527",
+  "src/GloveMotion.h": "abeed4393efca2257d31576d47b051062eb988126bc65b1308f85cae3a39ea99",
+  "src/KnownYou.h": "263c26430d06d33cebd44d962809e31623961a00cd34c7f3a0a886cf2a8038a9",
+  "src/ModelContract.h": "0018895d937c1109ba506feec9620301f2e4f3eac4e2f2f8729fccca11c323f2",
+  "src/WindowBuffer.h": "904c8829213aeb0b99fc9dc05398569dcddbf35f1660068a5059516aac4fdb8b",
+  "src/YorubaFontData.h": "3fcdaec89357fb0b0b67ed9c205a3bed3dcedaa37d87103ef98723406dd21773",
+  "src/YorubaText.h": "03ff2c067195b8e6d91f202d3d58335e5cad5beec8c1af975fcc05909d7575ea",
+  "src/main.cpp": "1f5639025d00c8bc7c561856aa416a2f6db3b9dca50bc18a1cfa688b6e5ac6e6",
+  "platformio.ini": "8881abee85b2640665ff12e1afbbbd2072d71654ef27b2af6106cd026195b104"
+}

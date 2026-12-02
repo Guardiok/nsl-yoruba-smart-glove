@@ -1,0 +1,13 @@
+evaluation,variant,group,class_count,support,correct,errors,pooled_true_group_accuracy_percent
+validation,float32,letters_except_j_z,24,968,275,693,28.40909090909091
+validation,float32,j_and_z,2,80,80,0,100.0
+validation,float32,ten_words,10,392,345,47,88.01020408163265
+validation,int8,letters_except_j_z,24,968,267,701,27.582644628099175
+validation,int8,j_and_z,2,80,80,0,100.0
+validation,int8,ten_words,10,392,347,45,88.5204081632653
+test,float32,letters_except_j_z,24,1200,242,958,20.166666666666668
+test,float32,j_and_z,2,100,85,15,85.0
+test,float32,ten_words,10,500,376,124,75.2
+test,int8,letters_except_j_z,24,1200,236,964,19.666666666666668
+test,int8,j_and_z,2,100,85,15,85.0
+test,int8,ten_words,10,500,375,125,75.0

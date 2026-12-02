@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="404" viewBox="0 0 1200 404" role="img" aria-labelledby="title desc">
+<title id="title">NSL–Yoruba smart glove — manual capture pipeline</title>
+<desc id="desc">External GPIO14 button requests150 frames of sixteen inertial features. A local36-class model selects the highest score; an explicit codebook maps it to OLED text and one of35 recordings, with V silent. ASL-derived training and prototype limitations remain explicit.</desc>
+<defs><marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="4" orient="auto"><path d="M0 0 L8 4 L0 8 Z" fill="#5b7d76"/></marker></defs>
+<rect width="1200" height="404" rx="18" fill="#f3f5ef"/>
+<rect x="0" width="1200" height="8" rx="4" fill="#285c4d"/>
+<text x="42" y="57" font-family="Arial,sans-serif" font-size="14" font-weight="700" letter-spacing="2" fill="#386353">NSL–YORUBA SMART GLOVE</text>
+<text x="42" y="98" font-family="Arial,sans-serif" font-size="29" font-weight="700" fill="#193c32">One deliberate capture. Local inference. Mapped output.</text>
+<g font-family="Arial,sans-serif">
+<rect x="42" y="133" width="239" height="156" rx="12" fill="#fff" stroke="#d6dfd5"/>
+<text x="62" y="167" fill="#466c5f" font-size="13" font-weight="700">01 / CAPTURE</text>
+<text x="62" y="202" fill="#193c32" font-size="23" font-weight="700">GPIO14 button</text>
+<text x="62" y="232" fill="#425950" font-size="16">Double-click to capture</text>
+<text x="62" y="259" fill="#425950" font-size="16">150 frames +15 settling</text>
+<path d="M293 212 H324" stroke="#5b7d76" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="339" y="133" width="240" height="156" rx="12" fill="#fff" stroke="#d6dfd5"/>
+<text x="359" y="167" fill="#466c5f" font-size="13" font-weight="700">02 / INFER</text>
+<text x="359" y="202" fill="#193c32" font-size="23" font-weight="700">Local LSTM</text>
+<text x="359" y="232" fill="#425950" font-size="16">150 ×16 input values</text>
+<text x="359" y="259" fill="#425950" font-size="16">ESP32 · nominal100 Hz</text>
+<path d="M591 212 H622" stroke="#5b7d76" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="637" y="133" width="227" height="156" rx="12" fill="#fff" stroke="#d6dfd5"/>
+<text x="657" y="167" fill="#466c5f" font-size="13" font-weight="700">03 / MAP</text>
+<text x="657" y="202" fill="#193c32" font-size="23" font-weight="700">Codebook</text>
+<text x="657" y="232" fill="#425950" font-size="16">Label → Yorùbá</text>
+<text x="657" y="259" fill="#425950" font-size="16">36 entries · V is silent</text>
+<path d="M876 212 H907" stroke="#5b7d76" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="922" y="133" width="236" height="156" rx="12" fill="#285c4d"/>
+<text x="942" y="167" fill="#cbe4cd" font-size="13" font-weight="700">04 / OUTPUT</text>
+<text x="942" y="202" fill="#fff" font-size="23" font-weight="700">Text + speech</text>
+<text x="942" y="232" fill="#e4eee5" font-size="16">35 recorded tracks</text>
+<text x="942" y="259" fill="#e4eee5" font-size="16">Same-label repeat OK</text>
+<path d="M42 319 H1158" stroke="#d6dfd5"/>
+<text x="42" y="351" fill="#425950" font-size="15">ASL-derived training · isolated gestures · not continuous-language interpretation</text>
+<text x="42" y="378" fill="#425950" font-size="15">GPIO14 capture/wake · EN reset · startup audio30/30 · preserve separate power supplies and USB isolation</text>
+</g></svg>

@@ -1,0 +1,60 @@
+{
+  "status": "PASS",
+  "environment": "esp32doit-devkit-v1",
+  "board_id": "esp32dev",
+  "platform": "espressif32@8.0.0",
+  "platformio_core": "6.2.0",
+  "command": "python -m platformio run -e esp32doit-devkit-v1 -j 2",
+  "compilation_scope": "Actual uploaded application and exact local1,336-file SDK; no source patching; bounded two-job compile after dependencies were installed.",
+  "initial_attempt": "Dependency installation/compile exceeded the runner deadline; stopped leftover compiler processes. This incomplete attempt was not counted as success.",
+  "successful_attempt_elapsed_seconds": 142.15,
+  "framework_arduinoespressif32": "4.30312.261116 (3.3.12)",
+  "framework_arduinoespressif32_esp32_libs": "3.3.12",
+  "toolchain_xtensa_esp_elf": "14.2.0+20260121",
+  "tool_esptool": "2.50400.0 (5.4.0)",
+  "adafruit_libraries": {
+    "BusIO": "1.17.4",
+    "Unified Sensor": "1.1.15",
+    "GFX": "1.12.1",
+    "SSD1306": "2.5.15"
+  },
+  "static_ram_bytes": 50260,
+  "reported_static_ram_limit_bytes": 327680,
+  "flash_bytes": 449728,
+  "reported_application_flash_limit_bytes": 1310720,
+  "warnings_present": true,
+  "warning_messages": [
+    "\"EI_PORTING_ARDUINO\" redefined",
+    "format '%d' expects argument of type 'int', but argument 2 has type 'uint32_t' {aka 'long unsigned int'} [-Wformat=]",
+    "format '%ld' expects argument of type 'long int', but argument 2 has type 'size_t' {aka 'unsigned int'} [-Wformat=]",
+    "format '%d' expects argument of type 'int', but argument 3 has type 'long unsigned int' [-Wformat=]",
+    "format '%d' expects argument of type 'int', but argument 2 has type 'long unsigned int' [-Wformat=]",
+    "format '%d' expects argument of type 'int', but argument 3 has type 'uint32_t' {aka 'long unsigned int'} [-Wformat=]",
+    "'template<class _Tp> struct std::is_pod' is deprecated: use 'is_standard_layout && is_trivial' instead [-Wdeprecated-declarations]",
+    "'esp_nn_aligned_s8_pad_end_with_value' defined but not used [-Wunused-function]",
+    "'esp_nn_aligned_s8_pad_with_value' defined but not used [-Wunused-function]",
+    "unused variable 'fft_length_data' [-Wunused-variable]",
+    "'TfLiteStatus tflite::{anonymous}::InitializeLutForInt16(TfLiteContext*, const TfLiteTensor*, TfLiteTensor*, tflite::SoftmaxParams*)' defined but not used [-Wunused-function]",
+    "'flatbuffers::uoffset_t flatbuffers::Vector<T>::Length() const [with T = long int; flatbuffers::uoffset_t = long unsigned int]' is deprecated: use size() instead [-Wdeprecated-declarations]",
+    "'const char* tflite::{anonymous}::OpNameFromRegistration(const TfLiteRegistration*)' defined but not used [-Wunused-function]"
+  ],
+  "artefact_identities_not_distributable_downloads": {
+    "firmware.bin": {
+      "bytes": 459792,
+      "sha256": "da28dfd23af5b2f0bce751ab8d894388a97c6e13600bf257683de294ac63d20d",
+      "publicly_included": false
+    },
+    "firmware.elf": {
+      "bytes": 10535772,
+      "sha256": "b625c18dc8c18d76fdfe5f08e9bc0f2224248d35bc76576d2ba887341f554987",
+      "publicly_included": false
+    }
+  },
+  "startup_volume": 30,
+  "external_capture_wake_gpio": 14,
+  "hardware_flashed": false,
+  "physical_test_performed": false,
+  "model_accuracy_retested": false,
+  "runtime_peak_ram_or_current_measured": false,
+  "licence_scope": "SDK imported locally for compilation only; SDK and compiled artefacts are excluded from public payload. This record does not grant reuse rights."
+}

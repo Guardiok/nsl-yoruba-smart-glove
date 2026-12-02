@@ -1,0 +1,727 @@
+{
+  "application": "Audacity",
+  "version": "3.7.3 (Debian 3.7.3+dfsg-1)",
+  "identity_basis": "User-confirmed order, not automated transcription or independent native listening",
+  "noise_profile": "Composite of 0.30 s low-level room-noise windows from all 22 originals, high-pass filtered before profiling",
+  "effects": {
+    "mono": "Audacity Stereo To Mono",
+    "highpass_hz": 80,
+    "highpass_rolloff_dB_per_octave": 12,
+    "noise_reduction_dB": 6,
+    "noise_sensitivity": 6,
+    "noise_frequency_smoothing_bands": 3,
+    "compressor": {
+      "thresholdDb": -18,
+      "makeupGainDb": 0,
+      "kneeWidthDb": 6,
+      "compressionRatio": 2.5,
+      "lookaheadMs": 1,
+      "attackMs": 10,
+      "releaseMs": 120
+    },
+    "normalization_peak_dBFS": -2,
+    "remove_dc_offset": true,
+    "edge_fade_ms": 10,
+    "time_stretch_or_pitch_change": false
+  },
+  "source_results": [
+    {
+      "source": "25-11-2026 02.31(2).mp3",
+      "noise_measurement_window_s": [
+        3.39,
+        3.69
+      ],
+      "noise_before_dBFS": -52.91057789906443,
+      "noise_after_dBFS": -58.900711687449565,
+      "noise_change_dB_before_any_normalization": -5.990133788385137,
+      "intermediate_wave": ".cache/processed_sources/25-11-2026 02.31(2).wav",
+      "seconds": 0.481673016000002
+    },
+    {
+      "source": "25-11-2026 02.32(2).mp3",
+      "noise_measurement_window_s": [
+        1.84,
+        2.14
+      ],
+      "noise_before_dBFS": -52.718810927817536,
+      "noise_after_dBFS": -58.70839983991078,
+      "noise_change_dB_before_any_normalization": -5.989588912093247,
+      "intermediate_wave": ".cache/processed_sources/25-11-2026 02.32(2).wav",
+      "seconds": 0.4492009580000058
+    },
+    {
+      "source": "25-11-2026 02.32(3).mp3",
+      "noise_measurement_window_s": [
+        1.84,
+        2.14
+      ],
+      "noise_before_dBFS": -52.86590187699936,
+      "noise_after_dBFS": -58.85635377790287,
+      "noise_change_dB_before_any_normalization": -5.990451900903508,
+      "intermediate_wave": ".cache/processed_sources/25-11-2026 02.32(3).wav",
+      "seconds": 0.4064800869999772
+    },
+    {
+      "source": "25-11-2026 02.32(4).mp3",
+      "noise_measurement_window_s": [
+        2.35,
+        2.65
+      ],
+      "noise_before_dBFS": -52.833555534250245,
+      "noise_after_dBFS": -58.82380995997305,
+      "noise_change_dB_before_any_normalization": -5.990254425722803,
+      "intermediate_wave": ".cache/processed_sources/25-11-2026 02.32(4).wav",
+      "seconds": 0.3992163009999672
+    },
+    {
+      "source": "25-11-2026 02.32(5).mp3",
+      "noise_measurement_window_s": [
+        2.22,
+        2.52
+      ],
+      "noise_before_dBFS": -52.62276180284932,
+      "noise_after_dBFS": -58.60198681582045,
+      "noise_change_dB_before_any_normalization": -5.979225012971135,
+      "intermediate_wave": ".cache/processed_sources/25-11-2026 02.32(5).wav",
+      "seconds": 0.3843524979999984
+    },
+    {
+      "source": "25-11-2026 02.32(6).mp3",
+      "noise_measurement_window_s": [
+        2.82,
+        3.12
+      ],
+      "noise_before_dBFS": -50.333468580335854,
+      "noise_after_dBFS": -56.32818701723396,
+      "noise_change_dB_before_any_normalization": -5.994718436898104,
+      "intermediate_wave": ".cache/processed_sources/25-11-2026 02.32(6).wav",
+      "seconds": 0.4386113570000134
+    },
+    {
+      "source": "25-11-2026 02.32.mp3",
+      "noise_measurement_window_s": [
+        2.19,
+        2.49
+      ],
+      "noise_before_dBFS": -53.41410733202403,
+      "noise_after_dBFS": -59.196877795816256,
+      "noise_change_dB_before_any_normalization": -5.782770463792225,
+      "intermediate_wave": ".cache/processed_sources/25-11-2026 02.32.wav",
+      "seconds": 0.37755230900000925
+    },
+    {
+      "source": "25-11-2026 02.33(2).mp3",
+      "noise_measurement_window_s": [
+        1.97,
+        2.27
+      ],
+      "noise_before_dBFS": -45.662825323838234,
+      "noise_after_dBFS": -51.229253013921195,
+      "noise_change_dB_before_any_normalization": -5.566427690082961,
+      "intermediate_wave": ".cache/processed_sources/25-11-2026 02.33(2).wav",
+      "seconds": 0.4647244270000215
+    },
+    {
+      "source": "25-11-2026 02.33.mp3",
+      "noise_measurement_window_s": [
+        2.2800000000000002,
+        2.58
+      ],
+      "noise_before_dBFS": -46.21142423121388,
+      "noise_after_dBFS": -52.07602565938544,
+      "noise_change_dB_before_any_normalization": -5.864601428171554,
+      "intermediate_wave": ".cache/processed_sources/25-11-2026 02.33.wav",
+      "seconds": 0.46340636600001517
+    },
+    {
+      "source": "25-11-2026 02.34.mp3",
+      "noise_measurement_window_s": [
+        1.1,
+        1.4000000000000001
+      ],
+      "noise_before_dBFS": -51.67658335747076,
+      "noise_after_dBFS": -57.628124260489734,
+      "noise_change_dB_before_any_normalization": -5.951540903018973,
+      "intermediate_wave": ".cache/processed_sources/25-11-2026 02.34.wav",
+      "seconds": 0.41956164900000203
+    },
+    {
+      "source": "25-11-2026 02.37(2).mp3",
+      "noise_measurement_window_s": [
+        0.74,
+        1.04
+      ],
+      "noise_before_dBFS": -51.411201848241355,
+      "noise_after_dBFS": -57.404626550099564,
+      "noise_change_dB_before_any_normalization": -5.99342470185821,
+      "intermediate_wave": ".cache/processed_sources/25-11-2026 02.37(2).wav",
+      "seconds": 0.40879796600000873
+    },
+    {
+      "source": "25-11-2026 02.37(3).mp3",
+      "noise_measurement_window_s": [
+        0.08,
+        0.38
+      ],
+      "noise_before_dBFS": -51.1194604785195,
+      "noise_after_dBFS": -57.1132125263624,
+      "noise_change_dB_before_any_normalization": -5.993752047842904,
+      "intermediate_wave": ".cache/processed_sources/25-11-2026 02.37(3).wav",
+      "seconds": 0.39669029000003775
+    },
+    {
+      "source": "25-11-2026 02.37(4).mp3",
+      "noise_measurement_window_s": [
+        0.08,
+        0.38
+      ],
+      "noise_before_dBFS": -49.74522211238743,
+      "noise_after_dBFS": -55.739292356502766,
+      "noise_change_dB_before_any_normalization": -5.994070244115335,
+      "intermediate_wave": ".cache/processed_sources/25-11-2026 02.37(4).wav",
+      "seconds": 0.4490595500000154
+    },
+    {
+      "source": "25-11-2026 02.37(5).mp3",
+      "noise_measurement_window_s": [
+        1.67,
+        1.97
+      ],
+      "noise_before_dBFS": -51.38461462831479,
+      "noise_after_dBFS": -57.378038882717476,
+      "noise_change_dB_before_any_normalization": -5.993424254402683,
+      "intermediate_wave": ".cache/processed_sources/25-11-2026 02.37(5).wav",
+      "seconds": 0.4158229559999995
+    },
+    {
+      "source": "25-11-2026 02.37(6).mp3",
+      "noise_measurement_window_s": [
+        0.08,
+        0.38
+      ],
+      "noise_before_dBFS": -51.92074268791863,
+      "noise_after_dBFS": -57.913090634517495,
+      "noise_change_dB_before_any_normalization": -5.992347946598862,
+      "intermediate_wave": ".cache/processed_sources/25-11-2026 02.37(6).wav",
+      "seconds": 0.4066480669999919
+    },
+    {
+      "source": "25-11-2026 02.37(7).mp3",
+      "noise_measurement_window_s": [
+        1.99,
+        2.29
+      ],
+      "noise_before_dBFS": -48.49484173719567,
+      "noise_after_dBFS": -54.49112504809612,
+      "noise_change_dB_before_any_normalization": -5.996283310900452,
+      "intermediate_wave": ".cache/processed_sources/25-11-2026 02.37(7).wav",
+      "seconds": 0.5228968310000255
+    },
+    {
+      "source": "25-11-2026 02.37.mp3",
+      "noise_measurement_window_s": [
+        0.8200000000000001,
+        1.12
+      ],
+      "noise_before_dBFS": -48.12073335046737,
+      "noise_after_dBFS": -52.74030076096955,
+      "noise_change_dB_before_any_normalization": -4.619567410502185,
+      "intermediate_wave": ".cache/processed_sources/25-11-2026 02.37.wav",
+      "seconds": 0.4011570689999644
+    },
+    {
+      "source": "25-11-2026 02.38(2).mp3",
+      "noise_measurement_window_s": [
+        1.58,
+        1.8800000000000001
+      ],
+      "noise_before_dBFS": -48.800497370986655,
+      "noise_after_dBFS": -54.79663343607831,
+      "noise_change_dB_before_any_normalization": -5.996136065091655,
+      "intermediate_wave": ".cache/processed_sources/25-11-2026 02.38(2).wav",
+      "seconds": 0.3873684550000007
+    },
+    {
+      "source": "25-11-2026 02.38(3).mp3",
+      "noise_measurement_window_s": [
+        2.49,
+        2.79
+      ],
+      "noise_before_dBFS": -52.25080482320563,
+      "noise_after_dBFS": -58.24227533224995,
+      "noise_change_dB_before_any_normalization": -5.991470509044326,
+      "intermediate_wave": ".cache/processed_sources/25-11-2026 02.38(3).wav",
+      "seconds": 0.4658168970000247
+    },
+    {
+      "source": "25-11-2026 02.38(4).mp3",
+      "noise_measurement_window_s": [
+        1.6600000000000001,
+        1.96
+      ],
+      "noise_before_dBFS": -51.98232041794562,
+      "noise_after_dBFS": -57.97415258378889,
+      "noise_change_dB_before_any_normalization": -5.99183216584327,
+      "intermediate_wave": ".cache/processed_sources/25-11-2026 02.38(4).wav",
+      "seconds": 0.44943023999996967
+    },
+    {
+      "source": "25-11-2026 02.38(5).mp3",
+      "noise_measurement_window_s": [
+        9.8,
+        10.1
+      ],
+      "noise_before_dBFS": -52.98601959962899,
+      "noise_after_dBFS": -58.97608204665913,
+      "noise_change_dB_before_any_normalization": -5.990062447030141,
+      "intermediate_wave": ".cache/processed_sources/25-11-2026 02.38(5).wav",
+      "seconds": 0.8747984219999694
+    },
+    {
+      "source": "25-11-2026 02.38.mp3",
+      "noise_measurement_window_s": [
+        2.49,
+        2.79
+      ],
+      "noise_before_dBFS": -48.386978445581725,
+      "noise_after_dBFS": -54.35610249973922,
+      "noise_change_dB_before_any_normalization": -5.969124054157497,
+      "intermediate_wave": ".cache/processed_sources/25-11-2026 02.38.wav",
+      "seconds": 0.3874909680000087
+    }
+  ],
+  "track_results": [
+    {
+      "track": 1,
+      "source_label": "a",
+      "display": "A",
+      "wav_relative_path": "processed_wav_masters/0001.wav",
+      "duration_s": 0.91,
+      "sample_rate": 48000,
+      "channels": 1,
+      "pcm_peak_dBFS": -2.000516457652724,
+      "selection_response": "\n{ \"Start\":0, \"End\":0.91 }\nBatchCommand finished: OK\n\n",
+      "seconds": 0.2960889400000042
+    },
+    {
+      "track": 2,
+      "source_label": "b",
+      "display": "B",
+      "wav_relative_path": "processed_wav_masters/0002.wav",
+      "duration_s": 0.93,
+      "sample_rate": 48000,
+      "channels": 1,
+      "pcm_peak_dBFS": -2.000516457652724,
+      "selection_response": "\n{ \"Start\":0, \"End\":0.93 }\nBatchCommand finished: OK\n\n",
+      "seconds": 0.252950946999988
+    },
+    {
+      "track": 3,
+      "source_label": "d",
+      "display": "D",
+      "wav_relative_path": "processed_wav_masters/0003.wav",
+      "duration_s": 1.32,
+      "sample_rate": 48000,
+      "channels": 1,
+      "pcm_peak_dBFS": -1.998847987327754,
+      "selection_response": "\n{ \"Start\":0, \"End\":1.32 }\nBatchCommand finished: OK\n\n",
+      "seconds": 0.322426073000031
+    },
+    {
+      "track": 4,
+      "source_label": "e",
+      "display": "E",
+      "wav_relative_path": "processed_wav_masters/0004.wav",
+      "duration_s": 1.3,
+      "sample_rate": 48000,
+      "channels": 1,
+      "pcm_peak_dBFS": -1.9995153369987098,
+      "selection_response": "\n{ \"Start\":0, \"End\":1.3 }\nBatchCommand finished: OK\n\n",
+      "seconds": 0.2493363840000029
+    },
+    {
+      "track": 5,
+      "source_label": "c",
+      "display": "Ẹ",
+      "wav_relative_path": "processed_wav_masters/0005.wav",
+      "duration_s": 0.9,
+      "sample_rate": 48000,
+      "channels": 1,
+      "pcm_peak_dBFS": -1.9991816557540498,
+      "selection_response": "\n{ \"Start\":0, \"End\":0.9 }\nBatchCommand finished: OK\n\n",
+      "seconds": 0.2567494219999844
+    },
+    {
+      "track": 6,
+      "source_label": "f",
+      "display": "F",
+      "wav_relative_path": "processed_wav_masters/0006.wav",
+      "duration_s": 1.48,
+      "sample_rate": 48000,
+      "channels": 1,
+      "pcm_peak_dBFS": -2.000516457652724,
+      "selection_response": "\n{ \"Start\":0, \"End\":1.48 }\nBatchCommand finished: OK\n\n",
+      "seconds": 0.2786601430000246
+    },
+    {
+      "track": 7,
+      "source_label": "g",
+      "display": "G",
+      "wav_relative_path": "processed_wav_masters/0007.wav",
+      "duration_s": 1.37,
+      "sample_rate": 48000,
+      "channels": 1,
+      "pcm_peak_dBFS": -2.0008501901806905,
+      "selection_response": "\n{ \"Start\":0, \"End\":1.37 }\nBatchCommand finished: OK\n\n",
+      "seconds": 0.30861975400000574
+    },
+    {
+      "track": 8,
+      "source_label": "q",
+      "display": "Gb",
+      "wav_relative_path": "processed_wav_masters/0008.wav",
+      "duration_s": 2.01,
+      "sample_rate": 48000,
+      "channels": 1,
+      "pcm_peak_dBFS": -2.000516457652724,
+      "selection_response": "\n{ \"Start\":0, \"End\":2.01 }\nBatchCommand finished: OK\n\n",
+      "seconds": 0.25214309699998694
+    },
+    {
+      "track": 9,
+      "source_label": "h",
+      "display": "H",
+      "wav_relative_path": "processed_wav_masters/0009.wav",
+      "duration_s": 0.88,
+      "sample_rate": 48000,
+      "channels": 1,
+      "pcm_peak_dBFS": -2.000516457652724,
+      "selection_response": "\n{ \"Start\":0, \"End\":0.88 }\nBatchCommand finished: OK\n\n",
+      "seconds": 0.2577755699999784
+    },
+    {
+      "track": 10,
+      "source_label": "i",
+      "display": "I",
+      "wav_relative_path": "processed_wav_masters/0010.wav",
+      "duration_s": 0.85,
+      "sample_rate": 48000,
+      "channels": 1,
+      "pcm_peak_dBFS": -1.999849031062719,
+      "selection_response": "\n{ \"Start\":0, \"End\":0.85 }\nBatchCommand finished: OK\n\n",
+      "seconds": 0.30581373799998346
+    },
+    {
+      "track": 11,
+      "source_label": "j",
+      "display": "J",
+      "wav_relative_path": "processed_wav_masters/0011.wav",
+      "duration_s": 0.81,
+      "sample_rate": 48000,
+      "channels": 1,
+      "pcm_peak_dBFS": -2.0008501901806905,
+      "selection_response": "\n{ \"Start\":0, \"End\":0.81 }\nBatchCommand finished: OK\n\n",
+      "seconds": 0.28843317500002286
+    },
+    {
+      "track": 12,
+      "source_label": "k",
+      "display": "K",
+      "wav_relative_path": "processed_wav_masters/0012.wav",
+      "duration_s": 1.24,
+      "sample_rate": 48000,
+      "channels": 1,
+      "pcm_peak_dBFS": -1.9995153369987098,
+      "selection_response": "\n{ \"Start\":0, \"End\":1.24 }\nBatchCommand finished: OK\n\n",
+      "seconds": 0.3327083070000185
+    },
+    {
+      "track": 13,
+      "source_label": "l",
+      "display": "L",
+      "wav_relative_path": "processed_wav_masters/0013.wav",
+      "duration_s": 1.33,
+      "sample_rate": 48000,
+      "channels": 1,
+      "pcm_peak_dBFS": -2.000516457652724,
+      "selection_response": "\n{ \"Start\":0, \"End\":1.33 }\nBatchCommand finished: OK\n\n",
+      "seconds": 0.2872667419999857
+    },
+    {
+      "track": 14,
+      "source_label": "m",
+      "display": "M",
+      "wav_relative_path": "processed_wav_masters/0014.wav",
+      "duration_s": 1.39,
+      "sample_rate": 48000,
+      "channels": 1,
+      "pcm_peak_dBFS": -1.999849031062719,
+      "selection_response": "\n{ \"Start\":0, \"End\":1.39 }\nBatchCommand finished: OK\n\n",
+      "seconds": 0.351473263999992
+    },
+    {
+      "track": 15,
+      "source_label": "n",
+      "display": "N",
+      "wav_relative_path": "processed_wav_masters/0015.wav",
+      "duration_s": 1.4,
+      "sample_rate": 48000,
+      "channels": 1,
+      "pcm_peak_dBFS": -2.001517693707479,
+      "selection_response": "\n{ \"Start\":0, \"End\":1.4 }\nBatchCommand finished: OK\n\n",
+      "seconds": 0.28663567500001363
+    },
+    {
+      "track": 16,
+      "source_label": "o",
+      "display": "O",
+      "wav_relative_path": "processed_wav_masters/0016.wav",
+      "duration_s": 1.22,
+      "sample_rate": 48000,
+      "channels": 1,
+      "pcm_peak_dBFS": -1.9995153369987098,
+      "selection_response": "\n{ \"Start\":0, \"End\":1.22 }\nBatchCommand finished: OK\n\n",
+      "seconds": 0.28847523799998953
+    },
+    {
+      "track": 17,
+      "source_label": "x",
+      "display": "Ọ",
+      "wav_relative_path": "processed_wav_masters/0017.wav",
+      "duration_s": 1.09,
+      "sample_rate": 48000,
+      "channels": 1,
+      "pcm_peak_dBFS": -1.999849031062719,
+      "selection_response": "\n{ \"Start\":0, \"End\":1.09 }\nBatchCommand finished: OK\n\n",
+      "seconds": 0.30792967399997906
+    },
+    {
+      "track": 18,
+      "source_label": "p",
+      "display": "P",
+      "wav_relative_path": "processed_wav_masters/0018.wav",
+      "duration_s": 0.96,
+      "sample_rate": 48000,
+      "channels": 1,
+      "pcm_peak_dBFS": -1.9991816557540498,
+      "selection_response": "\n{ \"Start\":0, \"End\":0.96 }\nBatchCommand finished: OK\n\n",
+      "seconds": 0.32337506199996824
+    },
+    {
+      "track": 19,
+      "source_label": "r",
+      "display": "R",
+      "wav_relative_path": "processed_wav_masters/0019.wav",
+      "duration_s": 1.28,
+      "sample_rate": 48000,
+      "channels": 1,
+      "pcm_peak_dBFS": -1.9991816557540498,
+      "selection_response": "\n{ \"Start\":0, \"End\":1.28 }\nBatchCommand finished: OK\n\n",
+      "seconds": 0.3549844189999476
+    },
+    {
+      "track": 20,
+      "source_label": "s",
+      "display": "S",
+      "wav_relative_path": "processed_wav_masters/0020.wav",
+      "duration_s": 1.23,
+      "sample_rate": 48000,
+      "channels": 1,
+      "pcm_peak_dBFS": -2.0008501901806905,
+      "selection_response": "\n{ \"Start\":0, \"End\":1.23 }\nBatchCommand finished: OK\n\n",
+      "seconds": 0.2846361279999883
+    },
+    {
+      "track": 21,
+      "source_label": "z",
+      "display": "Ṣ",
+      "wav_relative_path": "processed_wav_masters/0021.wav",
+      "duration_s": 1.2,
+      "sample_rate": 48000,
+      "channels": 1,
+      "pcm_peak_dBFS": -2.001183935531947,
+      "selection_response": "\n{ \"Start\":0, \"End\":1.2 }\nBatchCommand finished: OK\n\n",
+      "seconds": 0.33135903900000585
+    },
+    {
+      "track": 22,
+      "source_label": "t",
+      "display": "T",
+      "wav_relative_path": "processed_wav_masters/0022.wav",
+      "duration_s": 1.2,
+      "sample_rate": 48000,
+      "channels": 1,
+      "pcm_peak_dBFS": -1.9991816557540498,
+      "selection_response": "\n{ \"Start\":0, \"End\":1.2 }\nBatchCommand finished: OK\n\n",
+      "seconds": 0.3414018850000389
+    },
+    {
+      "track": 23,
+      "source_label": "u",
+      "display": "U",
+      "wav_relative_path": "processed_wav_masters/0023.wav",
+      "duration_s": 1.07,
+      "sample_rate": 48000,
+      "channels": 1,
+      "pcm_peak_dBFS": -1.999849031062719,
+      "selection_response": "\n{ \"Start\":0, \"End\":1.07 }\nBatchCommand finished: OK\n\n",
+      "seconds": 0.2756412619999651
+    },
+    {
+      "track": 24,
+      "source_label": "w",
+      "display": "W",
+      "wav_relative_path": "processed_wav_masters/0024.wav",
+      "duration_s": 1.16,
+      "sample_rate": 48000,
+      "channels": 1,
+      "pcm_peak_dBFS": -1.9995153369987098,
+      "selection_response": "\n{ \"Start\":0, \"End\":1.16 }\nBatchCommand finished: OK\n\n",
+      "seconds": 0.2955661500000133
+    },
+    {
+      "track": 25,
+      "source_label": "y",
+      "display": "Y",
+      "wav_relative_path": "processed_wav_masters/0025.wav",
+      "duration_s": 1.01,
+      "sample_rate": 48000,
+      "channels": 1,
+      "pcm_peak_dBFS": -1.999849031062719,
+      "selection_response": "\n{ \"Start\":0, \"End\":1.01 }\nBatchCommand finished: OK\n\n",
+      "seconds": 0.359682853000038
+    },
+    {
+      "track": 26,
+      "source_label": "good",
+      "display": "Ó dára",
+      "wav_relative_path": "processed_wav_masters/0026.wav",
+      "duration_s": 1.16,
+      "sample_rate": 48000,
+      "channels": 1,
+      "pcm_peak_dBFS": -2.000182737947062,
+      "selection_response": "\n{ \"Start\":0, \"End\":1.16 }\nBatchCommand finished: OK\n\n",
+      "seconds": 0.2780104870000173
+    },
+    {
+      "track": 27,
+      "source_label": "goodbye",
+      "display": "Ó dàbọ̀",
+      "wav_relative_path": "processed_wav_masters/0027.wav",
+      "duration_s": 1.39,
+      "sample_rate": 48000,
+      "channels": 1,
+      "pcm_peak_dBFS": -1.9991816557540498,
+      "selection_response": "\n{ \"Start\":0, \"End\":1.39 }\nBatchCommand finished: OK\n\n",
+      "seconds": 0.3524358930000062
+    },
+    {
+      "track": 28,
+      "source_label": "hello",
+      "display": "Báwo ni?",
+      "wav_relative_path": "processed_wav_masters/0028.wav",
+      "duration_s": 1.2,
+      "sample_rate": 48000,
+      "channels": 1,
+      "pcm_peak_dBFS": -1.998847987327754,
+      "selection_response": "\n{ \"Start\":0, \"End\":1.2 }\nBatchCommand finished: OK\n\n",
+      "seconds": 0.29139755400001377
+    },
+    {
+      "track": 29,
+      "source_label": "hungry",
+      "display": "Ebi ń pa mí",
+      "wav_relative_path": "processed_wav_masters/0029.wav",
+      "duration_s": 1.4,
+      "sample_rate": 48000,
+      "channels": 1,
+      "pcm_peak_dBFS": -1.999849031062719,
+      "selection_response": "\n{ \"Start\":0, \"End\":1.4 }\nBatchCommand finished: OK\n\n",
+      "seconds": 0.35168564500003185
+    },
+    {
+      "track": 30,
+      "source_label": "me",
+      "display": "Èmi",
+      "wav_relative_path": "processed_wav_masters/0030.wav",
+      "duration_s": 1.03,
+      "sample_rate": 48000,
+      "channels": 1,
+      "pcm_peak_dBFS": -1.9991816557540498,
+      "selection_response": "\n{ \"Start\":0, \"End\":1.03 }\nBatchCommand finished: OK\n\n",
+      "seconds": 0.34976992899999004
+    },
+    {
+      "track": 31,
+      "source_label": "no",
+      "display": "Rárá",
+      "wav_relative_path": "processed_wav_masters/0031.wav",
+      "duration_s": 1.01,
+      "sample_rate": 48000,
+      "channels": 1,
+      "pcm_peak_dBFS": -2.000182737947062,
+      "selection_response": "\n{ \"Start\":0, \"End\":1.01 }\nBatchCommand finished: OK\n\n",
+      "seconds": 0.3068336680000243
+    },
+    {
+      "track": 32,
+      "source_label": "please",
+      "display": "Ẹ jọ̀wọ́",
+      "wav_relative_path": "processed_wav_masters/0032.wav",
+      "duration_s": 1.25,
+      "sample_rate": 48000,
+      "channels": 1,
+      "pcm_peak_dBFS": -2.001517693707479,
+      "selection_response": "\n{ \"Start\":0, \"End\":1.25 }\nBatchCommand finished: OK\n\n",
+      "seconds": 0.308659539999951
+    },
+    {
+      "track": 33,
+      "source_label": "sorry",
+      "display": "Ẹ má bínú",
+      "wav_relative_path": "processed_wav_masters/0033.wav",
+      "duration_s": 1.42,
+      "sample_rate": 48000,
+      "channels": 1,
+      "pcm_peak_dBFS": -1.9991816557540498,
+      "selection_response": "\n{ \"Start\":0, \"End\":1.42 }\nBatchCommand finished: OK\n\n",
+      "seconds": 0.3104022080000277
+    },
+    {
+      "track": 34,
+      "source_label": "yes",
+      "display": "Bẹ́ẹ̀ ni",
+      "wav_relative_path": "processed_wav_masters/0034.wav",
+      "duration_s": 1.22,
+      "sample_rate": 48000,
+      "channels": 1,
+      "pcm_peak_dBFS": -2.0008501901806905,
+      "selection_response": "\n{ \"Start\":0, \"End\":1.22 }\nBatchCommand finished: OK\n\n",
+      "seconds": 0.26327985399996123
+    },
+    {
+      "track": 35,
+      "source_label": "you",
+      "display": "Ìwọ",
+      "wav_relative_path": "processed_wav_masters/0035.wav",
+      "duration_s": 1.02,
+      "sample_rate": 48000,
+      "channels": 1,
+      "pcm_peak_dBFS": -2.0008501901806905,
+      "selection_response": "\n{ \"Start\":0, \"End\":1.02 }\nBatchCommand finished: OK\n\n",
+      "seconds": 0.32736551400000735
+    }
+  ],
+  "status": "PASS_AUDACITY_PROCESSING_35_TRACKS",
+  "preliminary_controlled_noise_check": {
+    "source": "25-11-2026 02.37(2).mp3",
+    "window_s": [
+      0.2,
+      0.5
+    ],
+    "before_highpass_only_dBFS": -49.985435715390366,
+    "after_highpass_plus_noise_reduction_dBFS": -55.98080933803135,
+    "change_dB": -5.995373622640983,
+    "no_loudness_normalization_at_this_check": true
+  }
+}

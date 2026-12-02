@@ -1,0 +1,260 @@
+{
+  "source_csv_count": 1000,
+  "source_classes": {
+    "a": 25,
+    "b": 25,
+    "bad": 25,
+    "c": 25,
+    "d": 25,
+    "deaf": 25,
+    "e": 25,
+    "f": 25,
+    "fine": 25,
+    "g": 25,
+    "good": 25,
+    "goodbye": 25,
+    "h": 25,
+    "hello": 25,
+    "hungry": 25,
+    "i": 25,
+    "j": 25,
+    "k": 25,
+    "l": 25,
+    "m": 25,
+    "me": 25,
+    "n": 25,
+    "no": 25,
+    "o": 25,
+    "p": 25,
+    "please": 25,
+    "q": 25,
+    "r": 25,
+    "s": 25,
+    "sorry": 25,
+    "t": 25,
+    "thankyou": 25,
+    "u": 25,
+    "v": 25,
+    "w": 25,
+    "x": 25,
+    "y": 25,
+    "yes": 25,
+    "you": 25,
+    "z": 25
+  },
+  "source_participants": [
+    "001",
+    "002",
+    "003",
+    "004",
+    "005",
+    "006",
+    "007",
+    "008",
+    "009",
+    "010",
+    "011",
+    "012",
+    "013",
+    "014",
+    "015",
+    "016",
+    "017",
+    "018",
+    "019",
+    "020",
+    "021",
+    "022",
+    "023",
+    "024",
+    "025"
+  ],
+  "selected_source_csv_count": 900,
+  "selected_classes": [
+    "a",
+    "b",
+    "c",
+    "d",
+    "e",
+    "f",
+    "g",
+    "good",
+    "goodbye",
+    "h",
+    "hello",
+    "hungry",
+    "i",
+    "j",
+    "k",
+    "l",
+    "m",
+    "me",
+    "n",
+    "no",
+    "o",
+    "p",
+    "please",
+    "q",
+    "r",
+    "s",
+    "sorry",
+    "t",
+    "u",
+    "v",
+    "w",
+    "x",
+    "y",
+    "yes",
+    "you",
+    "z"
+  ],
+  "removed_class_names": [
+    "bad",
+    "deaf",
+    "fine",
+    "thankyou"
+  ],
+  "input_channel_count": 21,
+  "output_channels": [
+    "Qw",
+    "Qx",
+    "Qy",
+    "Qz",
+    "GYRx",
+    "GYRy",
+    "GYRz",
+    "ACCx",
+    "ACCy",
+    "ACCz",
+    "ACCx_body",
+    "ACCy_body",
+    "ACCz_body",
+    "ACCx_world",
+    "ACCy_world",
+    "ACCz_world"
+  ],
+  "output_channel_count": 16,
+  "accepted_trials": 9000,
+  "accepted_source_recordings": 900,
+  "retained_rows": 1350000,
+  "class_trial_counts": {
+    "a": 250,
+    "b": 250,
+    "c": 250,
+    "d": 250,
+    "e": 250,
+    "f": 250,
+    "g": 250,
+    "good": 250,
+    "goodbye": 250,
+    "h": 250,
+    "hello": 250,
+    "hungry": 250,
+    "i": 250,
+    "j": 250,
+    "k": 250,
+    "l": 250,
+    "m": 250,
+    "me": 250,
+    "n": 250,
+    "no": 250,
+    "o": 250,
+    "p": 250,
+    "please": 250,
+    "q": 250,
+    "r": 250,
+    "s": 250,
+    "sorry": 250,
+    "t": 250,
+    "u": 250,
+    "v": 250,
+    "w": 250,
+    "x": 250,
+    "y": 250,
+    "yes": 250,
+    "you": 250,
+    "z": 250
+  },
+  "excluded_source_or_segment_count": 0,
+  "exact_duplicate_imu_window_groups": 0,
+  "exact_duplicate_imu_window_trials": 0,
+  "source_channel_ranges": {
+    "Qw": [
+      -0.219666,
+      0.999878
+    ],
+    "Qx": [
+      -0.598633,
+      0.995667
+    ],
+    "Qy": [
+      -0.986328,
+      0.697021
+    ],
+    "Qz": [
+      -0.644043,
+      0.945984
+    ],
+    "GYRx": [
+      -3.572519,
+      7.442748
+    ],
+    "GYRy": [
+      -6.801527,
+      9.893129
+    ],
+    "GYRz": [
+      -3.793893,
+      4.015267
+    ],
+    "ACCx": [
+      -19.137035,
+      19.055689
+    ],
+    "ACCy": [
+      -19.186085,
+      19.585644
+    ],
+    "ACCz": [
+      -19.45166,
+      19.349976
+    ],
+    "ACCx_body": [
+      -23.875538,
+      13.329053
+    ],
+    "ACCy_body": [
+      -18.571192,
+      17.018408
+    ],
+    "ACCz_body": [
+      -28.003931,
+      18.348682
+    ],
+    "ACCx_world": [
+      -19.066456,
+      22.70437
+    ],
+    "ACCy_world": [
+      -17.804371,
+      20.006739
+    ],
+    "ACCz_world": [
+      -29.120068,
+      16.649952
+    ]
+  },
+  "source_trial_timing": {
+    "min_first_to_last_ms": 1458.0047130584717,
+    "max_first_to_last_ms": 1497.3139762878418,
+    "trials_with_dt_outside_5_to_15_ms": 927,
+    "source_dt_min_ms": 1.031637191772461,
+    "source_dt_max_ms": 30.673503875732422
+  },
+  "uploaded_you_csv_matches_public_008_you_byte_for_byte": true,
+  "gap_threshold_ms": 50.0,
+  "inter_trial_gap_min_ms": 69.89192962646484,
+  "inter_trial_gap_max_ms": 76586.35234832764,
+  "duration_seconds": 13.84,
+  "note": "No denoising, amplitude normalization, feature conversion, row interpolation or classification performed. Hashes use float32 projection to match embedded input precision."
+}

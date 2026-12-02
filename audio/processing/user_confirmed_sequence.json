@@ -1,0 +1,59 @@
+{
+  "long_file": "25-11-2026 02.38(5).mp3",
+  "long_letter_order": [
+    "K",
+    "L",
+    "M",
+    "N",
+    "O",
+    "Ọ",
+    "P",
+    "R",
+    "S",
+    "Ṣ",
+    "T",
+    "U",
+    "W",
+    "Y"
+  ],
+  "short_letter_order": [
+    "A",
+    "B",
+    "D",
+    "E",
+    "Ẹ",
+    "F",
+    "G",
+    "Gb",
+    "H",
+    "I",
+    "J"
+  ],
+  "short_letter_order_confirmed": true,
+  "expressions_timestamp_order_as_user_typed": "Bawo ni, Bee ni, Rara, Iwo, Emi, Odara, Odabo, E ma binu, Ejowo, E bi n pami",
+  "expression_timestamp_files": [
+    "25-11-2026 02.31(2).mp3",
+    "25-11-2026 02.32.mp3",
+    "25-11-2026 02.32(2).mp3",
+    "25-11-2026 02.32(3).mp3",
+    "25-11-2026 02.32(4).mp3",
+    "25-11-2026 02.32(5).mp3",
+    "25-11-2026 02.32(6).mp3",
+    "25-11-2026 02.33.mp3",
+    "25-11-2026 02.33(2).mp3",
+    "25-11-2026 02.34.mp3"
+  ],
+  "expression_source_labels_in_timestamp_order": [
+    "hello",
+    "yes",
+    "no",
+    "you",
+    "me",
+    "good",
+    "goodbye",
+    "sorry",
+    "please",
+    "hungry"
+  ],
+  "identity_basis": "User-confirmed recording sequence; not certified native-speaker listening by the assistant."
+}

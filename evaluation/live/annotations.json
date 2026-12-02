@@ -1,0 +1,57 @@
+{
+  "purpose": "Preserve explicit user confirmations for the completed, limited current-IMU36 live tests; never infer true gestures solely from predictions",
+  "sources": [
+    {
+      "alias": "hello",
+      "file": "RUNTIME CPU 240MHz loop.txt",
+      "sha256": "481c894a53216ea38fd0690003ef66921985b01ed97757d07999eb94a66e75b8",
+      "complete_records": 11
+    },
+    {
+      "alias": "q",
+      "file": "testingQ.txt",
+      "sha256": "1302d65f7d20802f084898eb76ce736c728d552115b7081f779db5213948e65a",
+      "complete_records": 6
+    },
+    {
+      "alias": "mixed",
+      "file": "testing for yes and z.txt",
+      "sha256": "06feefd4f16e72b7eaa83725215734b699ba35d5eb7c53db2bbc7452839ef792",
+      "complete_records": 22
+    }
+  ],
+  "hello_phase_confirmation": {
+    "source": "hello_reference_gesture_boundary / run7_onward user selection",
+    "practice_reference_mismatch_runs": [1, 2, 3, 4, 5, 6],
+    "paper_reference_HELLO_runs": [7, 8, 9, 10, 11],
+    "post_familiarization_not_predeclared_unbiased_test": true
+  },
+  "q_target_provenance": {
+    "source": "testingQ.txt supplied directly in response to the prelabelled five-Q-capture instruction",
+    "planned_runs": [1, 2, 3, 4, 5],
+    "additional_run": 6,
+    "extra_success_does_not_replace_error": true
+  },
+  "current_firmware_confirmation": "User selected current_imu36 for the earlier live YES/Z tests; same current 36-class IMU-only firmware as HELLO/Q",
+  "mixed_label_confirmation": {
+    "runs31_37": "User selected letter_y in mixed_log_runs31_37_intent",
+    "run25_and_runs28_30": "User selected mapping_confirmed: performed Z at run25 and YES at runs28–30",
+    "other_pre_reset_intended_labels": "Not provided; do not assign true labels from displayed outputs"
+  },
+  "mixed_pre_reset_intended_labels": {
+    "25": "z",
+    "28": "yes",
+    "29": "yes",
+    "30": "yes",
+    "31": "y",
+    "32": "y",
+    "33": "y",
+    "34": "y",
+    "35": "y",
+    "36": "y",
+    "37": "y"
+  },
+  "gesture_labels_independently_video_verified": false,
+  "no_new_trials_requested": true,
+  "formal_report_or_existing_workbook_edits_authorized_by_this_annotation": false
+}

@@ -1,0 +1,492 @@
+
+[RUNTIME] CPU=240MHz loop_core=1 ESP_NN=1 free_heap=321656 min_free_heap=316060
+[RUNTIME] CPU=240MHz loop_core=1 ESP_NN=1 free_heap=321656 min_free_heap=316060
+[LIMIT] Mounting/yaw/quaternion/source gyro compatibility still needs live verification.
+[CAPTURE] ~150ms settling, then1.5s window. No display transfers during the window.
+[WINDOW] rows=150 span_ms=1490.000 expected_span_ms=1490.000
+[LIVE IMU36] run=1 label=j score=41.80%
+[TIMING] run_wall_ms=195.114 sdk_dsp_ms=5.300 sdk_nn_ms=189.251
+[CHECK] input_fnv1a=31C6F91B output_fnv1a=D387B59D heap_before=321656 heap_after=321656 min_heap=296644
+[LIVE TIMING] request_to_arm_ms=97.454 arm_to_settle_done_ms=147.458 settle_done_to_first_ms=10.000
+[LIVE TIMING] window_span_ms=1490.000 request_to_first_ms=254.912 request_to_model_done_ms=2039.543
+[LIVE TIMING] request_to_display_done_ms=2138.586 (includes capture/UI; no audio)
+  a=0.007812
+  b=0.003906
+  c=0.000000
+  d=0.000000
+  e=0.000000
+  f=0.000000
+  g=0.000000
+  good=0.003906
+  goodbye=0.003906
+  h=0.000000
+  hello=0.000000
+  hungry=0.085938
+  i=0.003906
+  j=0.417969
+  k=0.050781
+  l=0.003906
+  m=0.003906
+  me=0.246094
+  n=0.027344
+  no=0.000000
+  o=0.000000
+  p=0.000000
+  please=0.000000
+  q=0.000000
+  r=0.007812
+  s=0.011719
+  sorry=0.000000
+  t=0.007812
+  u=0.003906
+  v=0.011719
+  w=0.019531
+  x=0.011719
+  y=0.058594
+  yes=0.000000
+  you=0.000000
+  z=0.000000
+[CAPTURE] ~150ms settling, then1.5s window. No display transfers during the window.
+[WINDOW] rows=150 span_ms=1490.000 expected_span_ms=1490.000
+[LIVE IMU36] run=2 label=sorry score=48.05%
+[TIMING] run_wall_ms=194.945 sdk_dsp_ms=5.187 sdk_nn_ms=189.253
+[CHECK] input_fnv1a=490BFBE9 output_fnv1a=5DFDA6BF heap_before=321568 heap_after=321568 min_heap=296556
+[LIVE TIMING] request_to_arm_ms=97.695 arm_to_settle_done_ms=150.118 settle_done_to_first_ms=10.000
+[LIVE TIMING] window_span_ms=1490.000 request_to_first_ms=257.813 request_to_model_done_ms=2041.243
+[LIVE TIMING] request_to_display_done_ms=2140.380 (includes capture/UI; no audio)
+  a=0.000000
+  b=0.000000
+  c=0.000000
+  d=0.000000
+  e=0.000000
+  f=0.000000
+  g=0.191406
+  good=0.000000
+  goodbye=0.000000
+  h=0.019531
+  hello=0.003906
+  hungry=0.000000
+  i=0.000000
+  j=0.000000
+  k=0.000000
+  l=0.000000
+  m=0.000000
+  me=0.000000
+  n=0.000000
+  no=0.000000
+  o=0.000000
+  p=0.000000
+  please=0.218750
+  q=0.000000
+  r=0.000000
+  s=0.000000
+  sorry=0.480469
+  t=0.000000
+  u=0.000000
+  v=0.000000
+  w=0.000000
+  x=0.000000
+  y=0.000000
+  yes=0.000000
+  you=0.000000
+  z=0.085938
+[CAPTURE] ~150ms settling, then1.5s window. No display transfers during the window.
+[WINDOW] rows=150 span_ms=1490.000 expected_span_ms=1490.000
+[LIVE IMU36] run=3 label=goodbye score=59.38%
+[TIMING] run_wall_ms=194.958 sdk_dsp_ms=5.198 sdk_nn_ms=189.245
+[CHECK] input_fnv1a=D6E3A4B5 output_fnv1a=838DBA12 heap_before=321568 heap_after=321568 min_heap=296556
+[LIVE TIMING] request_to_arm_ms=97.691 arm_to_settle_done_ms=150.122 settle_done_to_first_ms=10.000
+[LIVE TIMING] window_span_ms=1490.000 request_to_first_ms=257.813 request_to_model_done_ms=2041.284
+[LIVE TIMING] request_to_display_done_ms=2140.693 (includes capture/UI; no audio)
+  a=0.000000
+  b=0.000000
+  c=0.000000
+  d=0.000000
+  e=0.000000
+  f=0.003906
+  g=0.000000
+  good=0.304688
+  goodbye=0.593750
+  h=0.000000
+  hello=0.000000
+  hungry=0.003906
+  i=0.003906
+  j=0.000000
+  k=0.003906
+  l=0.003906
+  m=0.003906
+  me=0.000000
+  n=0.003906
+  no=0.015625
+  o=0.000000
+  p=0.000000
+  please=0.000000
+  q=0.000000
+  r=0.003906
+  s=0.023438
+  sorry=0.000000
+  t=0.003906
+  u=0.000000
+  v=0.000000
+  w=0.003906
+  x=0.000000
+  y=0.011719
+  yes=0.000000
+  you=0.000000
+  z=0.000000
+[CAPTURE] ~150ms settling, then1.5s window. No display transfers during the window.
+[WINDOW] rows=150 span_ms=1490.000 expected_span_ms=1490.000
+[LIVE IMU36] run=4 label=hungry score=96.88%
+[TIMING] run_wall_ms=194.927 sdk_dsp_ms=5.184 sdk_nn_ms=189.237
+[CHECK] input_fnv1a=6A0A34E5 output_fnv1a=DD13DE17 heap_before=321568 heap_after=321568 min_heap=296556
+[LIVE TIMING] request_to_arm_ms=97.695 arm_to_settle_done_ms=147.118 settle_done_to_first_ms=10.000
+[LIVE TIMING] window_span_ms=1490.000 request_to_first_ms=254.813 request_to_model_done_ms=2039.206
+[LIVE TIMING] request_to_display_done_ms=2138.564 (includes capture/UI; no audio)
+  a=0.000000
+  b=0.000000
+  c=0.000000
+  d=0.000000
+  e=0.000000
+  f=0.000000
+  g=0.000000
+  good=0.031250
+  goodbye=0.000000
+  h=0.000000
+  hello=0.000000
+  hungry=0.968750
+  i=0.000000
+  j=0.000000
+  k=0.000000
+  l=0.000000
+  m=0.000000
+  me=0.000000
+  n=0.000000
+  no=0.000000
+  o=0.000000
+  p=0.000000
+  please=0.000000
+  q=0.000000
+  r=0.000000
+  s=0.000000
+  sorry=0.000000
+  t=0.000000
+  u=0.000000
+  v=0.000000
+  w=0.000000
+  x=0.000000
+  y=0.000000
+  yes=0.000000
+  you=0.000000
+  z=0.000000
+[CAPTURE] ~150ms settling, then1.5s window. No display transfers during the window.
+[WINDOW] rows=150 span_ms=1490.000 expected_span_ms=1490.000
+[LIVE IMU36] run=5 label=j score=54.30%
+[TIMING] run_wall_ms=194.959 sdk_dsp_ms=5.193 sdk_nn_ms=189.252
+[CHECK] input_fnv1a=43042554 output_fnv1a=287EE5E0 heap_before=321568 heap_after=321568 min_heap=296556
+[LIVE TIMING] request_to_arm_ms=97.687 arm_to_settle_done_ms=145.126 settle_done_to_first_ms=10.000
+[LIVE TIMING] window_span_ms=1490.000 request_to_first_ms=252.813 request_to_model_done_ms=2037.238
+[LIVE TIMING] request_to_display_done_ms=2136.281 (includes capture/UI; no audio)
+  a=0.000000
+  b=0.000000
+  c=0.000000
+  d=0.000000
+  e=0.000000
+  f=0.000000
+  g=0.007812
+  good=0.011719
+  goodbye=0.000000
+  h=0.000000
+  hello=0.125000
+  hungry=0.281250
+  i=0.000000
+  j=0.542969
+  k=0.000000
+  l=0.000000
+  m=0.000000
+  me=0.000000
+  n=0.000000
+  no=0.000000
+  o=0.000000
+  p=0.000000
+  please=0.000000
+  q=0.000000
+  r=0.000000
+  s=0.000000
+  sorry=0.000000
+  t=0.000000
+  u=0.000000
+  v=0.000000
+  w=0.000000
+  x=0.000000
+  y=0.000000
+  yes=0.000000
+  you=0.000000
+  z=0.035156
+[CAPTURE] ~150ms settling, then1.5s window. No display transfers during the window.
+[WINDOW] rows=150 span_ms=1490.000 expected_span_ms=1490.000
+[LIVE IMU36] run=6 label=please score=33.59%
+[TIMING] run_wall_ms=194.944 sdk_dsp_ms=5.181 sdk_nn_ms=189.257
+[CHECK] input_fnv1a=66EBAA7B output_fnv1a=81AC8263 heap_before=321568 heap_after=321568 min_heap=296556
+[LIVE TIMING] request_to_arm_ms=97.687 arm_to_settle_done_ms=145.126 settle_done_to_first_ms=10.000
+[LIVE TIMING] window_span_ms=1490.000 request_to_first_ms=252.813 request_to_model_done_ms=2037.267
+[LIVE TIMING] request_to_display_done_ms=2136.450 (includes capture/UI; no audio)
+  a=0.003906
+  b=0.000000
+  c=0.000000
+  d=0.003906
+  e=0.000000
+  f=0.000000
+  g=0.015625
+  good=0.000000
+  goodbye=0.000000
+  h=0.003906
+  hello=0.000000
+  hungry=0.003906
+  i=0.000000
+  j=0.000000
+  k=0.003906
+  l=0.003906
+  m=0.000000
+  me=0.058594
+  n=0.003906
+  no=0.000000
+  o=0.003906
+  p=0.058594
+  please=0.335938
+  q=0.171875
+  r=0.000000
+  s=0.003906
+  sorry=0.257812
+  t=0.000000
+  u=0.000000
+  v=0.007812
+  w=0.000000
+  x=0.000000
+  y=0.003906
+  yes=0.000000
+  you=0.011719
+  z=0.023438
+[CAPTURE] ~150ms settling, then1.5s window. No display transfers during the window.
+[WINDOW] rows=150 span_ms=1490.000 expected_span_ms=1490.000
+[LIVE IMU36] run=7 label=hello score=99.22%
+[TIMING] run_wall_ms=194.969 sdk_dsp_ms=5.197 sdk_nn_ms=189.257
+[CHECK] input_fnv1a=67684913 output_fnv1a=3EAF1E62 heap_before=321524 heap_after=321524 min_heap=296512
+[LIVE TIMING] request_to_arm_ms=97.489 arm_to_settle_done_ms=147.328 settle_done_to_first_ms=10.000
+[LIVE TIMING] window_span_ms=1490.000 request_to_first_ms=254.817 request_to_model_done_ms=2039.231
+[LIVE TIMING] request_to_display_done_ms=2138.347 (includes capture/UI; no audio)
+  a=0.000000
+  b=0.000000
+  c=0.000000
+  d=0.000000
+  e=0.000000
+  f=0.000000
+  g=0.000000
+  good=0.000000
+  goodbye=0.000000
+  h=0.000000
+  hello=0.992188
+  hungry=0.000000
+  i=0.000000
+  j=0.000000
+  k=0.000000
+  l=0.000000
+  m=0.000000
+  me=0.000000
+  n=0.000000
+  no=0.000000
+  o=0.000000
+  p=0.000000
+  please=0.000000
+  q=0.000000
+  r=0.000000
+  s=0.000000
+  sorry=0.000000
+  t=0.000000
+  u=0.000000
+  v=0.000000
+  w=0.000000
+  x=0.000000
+  y=0.000000
+  yes=0.003906
+  you=0.000000
+  z=0.003906
+[CAPTURE] ~150ms settling, then1.5s window. No display transfers during the window.
+[WINDOW] rows=150 span_ms=1490.000 expected_span_ms=1490.000
+[LIVE IMU36] run=8 label=hello score=77.73%
+[TIMING] run_wall_ms=194.942 sdk_dsp_ms=5.182 sdk_nn_ms=189.253
+[CHECK] input_fnv1a=FBECC646 output_fnv1a=3B3385D0 heap_before=321524 heap_after=321524 min_heap=296512
+[LIVE TIMING] request_to_arm_ms=97.685 arm_to_settle_done_ms=151.101 settle_done_to_first_ms=10.000
+[LIVE TIMING] window_span_ms=1490.000 request_to_first_ms=258.786 request_to_model_done_ms=2043.193
+[LIVE TIMING] request_to_display_done_ms=2142.315 (includes capture/UI; no audio)
+  a=0.000000
+  b=0.000000
+  c=0.000000
+  d=0.000000
+  e=0.000000
+  f=0.000000
+  g=0.000000
+  good=0.000000
+  goodbye=0.000000
+  h=0.000000
+  hello=0.777344
+  hungry=0.011719
+  i=0.000000
+  j=0.011719
+  k=0.000000
+  l=0.000000
+  m=0.000000
+  me=0.000000
+  n=0.000000
+  no=0.000000
+  o=0.000000
+  p=0.000000
+  please=0.000000
+  q=0.000000
+  r=0.000000
+  s=0.000000
+  sorry=0.000000
+  t=0.000000
+  u=0.000000
+  v=0.000000
+  w=0.000000
+  x=0.000000
+  y=0.000000
+  yes=0.011719
+  you=0.003906
+  z=0.179688
+[CAPTURE] ~150ms settling, then1.5s window. No display transfers during the window.
+[WINDOW] rows=150 span_ms=1490.000 expected_span_ms=1490.000
+[LIVE IMU36] run=9 label=hello score=99.61%
+[TIMING] run_wall_ms=194.914 sdk_dsp_ms=5.197 sdk_nn_ms=189.202
+[CHECK] input_fnv1a=2DAA9BCE output_fnv1a=70A88706 heap_before=321524 heap_after=321524 min_heap=296512
+[LIVE TIMING] request_to_arm_ms=97.687 arm_to_settle_done_ms=145.126 settle_done_to_first_ms=10.000
+[LIVE TIMING] window_span_ms=1490.000 request_to_first_ms=252.813 request_to_model_done_ms=2037.201
+[LIVE TIMING] request_to_display_done_ms=2136.334 (includes capture/UI; no audio)
+  a=0.000000
+  b=0.000000
+  c=0.000000
+  d=0.000000
+  e=0.000000
+  f=0.000000
+  g=0.000000
+  good=0.000000
+  goodbye=0.000000
+  h=0.000000
+  hello=0.996094
+  hungry=0.000000
+  i=0.000000
+  j=0.000000
+  k=0.000000
+  l=0.000000
+  m=0.000000
+  me=0.000000
+  n=0.000000
+  no=0.000000
+  o=0.000000
+  p=0.000000
+  please=0.000000
+  q=0.000000
+  r=0.000000
+  s=0.000000
+  sorry=0.000000
+  t=0.000000
+  u=0.000000
+  v=0.000000
+  w=0.000000
+  x=0.000000
+  y=0.000000
+  yes=0.003906
+  you=0.000000
+  z=0.000000
+[CAPTURE] ~150ms settling, then1.5s window. No display transfers during the window.
+[WINDOW] rows=150 span_ms=1490.000 expected_span_ms=1490.000
+[LIVE IMU36] run=10 label=hello score=99.61%
+[TIMING] run_wall_ms=194.930 sdk_dsp_ms=5.185 sdk_nn_ms=189.245
+[CHECK] input_fnv1a=F7C56939 output_fnv1a=70A88706 heap_before=321524 heap_after=321524 min_heap=296512
+[LIVE TIMING] request_to_arm_ms=97.666 arm_to_settle_done_ms=151.147 settle_done_to_first_ms=10.000
+[LIVE TIMING] window_span_ms=1490.000 request_to_first_ms=258.813 request_to_model_done_ms=2043.229
+[LIVE TIMING] request_to_display_done_ms=2142.344 (includes capture/UI; no audio)
+  a=0.000000
+  b=0.000000
+  c=0.000000
+  d=0.000000
+  e=0.000000
+  f=0.000000
+  g=0.000000
+  good=0.000000
+  goodbye=0.000000
+  h=0.000000
+  hello=0.996094
+  hungry=0.000000
+  i=0.000000
+  j=0.000000
+  k=0.000000
+  l=0.000000
+  m=0.000000
+  me=0.000000
+  n=0.000000
+  no=0.000000
+  o=0.000000
+  p=0.000000
+  please=0.000000
+  q=0.000000
+  r=0.000000
+  s=0.000000
+  sorry=0.000000
+  t=0.000000
+  u=0.000000
+  v=0.000000
+  w=0.000000
+  x=0.000000
+  y=0.000000
+  yes=0.003906
+  you=0.000000
+  z=0.000000
+[CAPTURE] ~150ms settling, then1.5s window. No display transfers during the window.
+[WINDOW] rows=150 span_ms=1490.000 expected_span_ms=1490.000
+[LIVE IMU36] run=11 label=hello score=99.22%
+[TIMING] run_wall_ms=194.954 sdk_dsp_ms=5.198 sdk_nn_ms=189.247
+[CHECK] input_fnv1a=7947AF51 output_fnv1a=54720E17 heap_before=321524 heap_after=321524 min_heap=296512
+[LIVE TIMING] request_to_arm_ms=97.670 arm_to_settle_done_ms=147.143 settle_done_to_first_ms=10.000
+[LIVE TIMING] window_span_ms=1490.000 request_to_first_ms=254.813 request_to_model_done_ms=2039.253
+[LIVE TIMING] request_to_display_done_ms=2138.374 (includes capture/UI; no audio)
+  a=0.000000
+  b=0.000000
+  c=0.000000
+  d=0.000000
+  e=0.000000
+  f=0.000000
+  g=0.000000
+  good=0.000000
+  goodbye=0.000000
+  h=0.000000
+  hello=0.992188
+  hungry=0.000000
+  i=0.000000
+  j=0.000000
+  k=0.000000
+  l=0.000000
+  m=0.000000
+  me=0.000000
+  n=0.000000
+  no=0.000000
+  o=0.000000
+  p=0.000000
+  please=0.000000
+  q=0.000000
+  r=0.000000
+  s=0.000000
+  sorry=0.000000
+  t=0.000000
+  u=0.000000
+  v=0.000000
+  w=0.000000
+  x=0.000000
+  y=0.000000
+  yes=0.003906
+  you=0.000000
+  z=0.000000
+
+
+
+the first attempts were wrong because I was using the wrong gesture. after i checked what gesture of hello the paper used I was able to get accurate results

@@ -1,0 +1,24 @@
+PASS strict model axes / ranking validation
+PASS unchanged saved 2400-value fixture hash
+PASS idle ignored / one fresh first-complete window frozen / exact sample order
+PASS NaN/missed tick/nonmonotonic/gap/transport faults abort until NEW deliberate arm
+PASS double click only / single+bounce ignored / four-second hold / second-long-press priority / wake press ignored / millis wrap
+PASS 36 exact labels/35 independent tracks/one silent space/all Yoruba glyph coverage
+PASS DFPlayer MP3-folder command/checksum/noise/recovery parser
+PASS startup ON at30; missing SD-count REPLY does not gate MP3 command; valid track bounds
+PASS same-track repeat accepted / playing clip preempted / only newest pending audio survives
+PASS capture cancel removes pending old speech / module error not a permanent software mute / stop then standby
+PASS UART backpressure drops stale request / completion timeout stops without permanent mute
+PASS preserved filter finite/quaternion/gravity-removal sanity
+ALL 12 TEST GROUPS PASSED (host logic/UART MOCKED, NOT physical validation).
+PASS APP manual ONLY / fresh single window / .18 score and .01 margin accepted / same-label replays
+PASS APP busy requests ignored; FIRST completed window frozen, not replaced with newer idle data
+PASS APP saved/CSV never speak; preserved V is intentionally silent
+PASS APP fault/timeout/cancel/classifier error never invent a result or audio
+PASS APP audio defaults ON at30; file-count reply not required; AUTO command disabled; latest mapping replaces audio
+PASS APP initial warmup is explicit; first accepted capture does not silently lose speech to startup
+PASS APP actual processButton routes exactly one double-click to capture
+PASS APP sleep parks sampler before I2C, sends DFPlayer standby, IMU sleep/OLED off, sets external GPIO14-low wake
+PASS APP held capture button cannot enter level-triggered sleep; unacknowledged sampler causes safe sleep abort
+PASS APP runtime OLED retains bounded 16-byte chunks and Yoruba bitmap text
+ALL 10 APPLICATION GROUPS PASSED (board/classifier/sleep MOCKED, NOT physical validation).

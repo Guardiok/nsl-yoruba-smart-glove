@@ -1,0 +1,32 @@
+{
+  "experiment": "IMU-only 36-class source-data experiment; NEW model required",
+  "nominal_frequency_hz": 100,
+  "window_size_ms": 1500,
+  "time_steps": 150,
+  "sensor_axis_count": 16,
+  "ordered_axes": [
+    "Qw",
+    "Qx",
+    "Qy",
+    "Qz",
+    "GYRx",
+    "GYRy",
+    "GYRz",
+    "ACCx",
+    "ACCy",
+    "ACCz",
+    "ACCx_body",
+    "ACCy_body",
+    "ACCz_body",
+    "ACCx_world",
+    "ACCy_world",
+    "ACCz_world"
+  ],
+  "raw_input_values": 2400,
+  "class_count": 36,
+  "processing": "raw/pass-through, retain time order",
+  "normalization": "Fit fresh scaler on training data only; export it; do not reuse the 3150-value 21-axis scaler or double-normalize.",
+  "model_starting_point": "Preserve existing LSTM32 -> LSTM16 -> last timestep -> Dense16ReLU hidden design; new Dense36 softmax; train from scratch. Exact deployability must be checked on the actual new export.",
+  "validation_warning": "A default random internal validation split can share training participants. Separate testing category is held out by participant.",
+  "live_testing_required": true
+}

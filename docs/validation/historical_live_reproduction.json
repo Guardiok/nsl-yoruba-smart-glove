@@ -1,0 +1,27 @@
+{
+  "status": "PASS",
+  "reproduced_in_disposable_copy": true,
+  "tracked_evidence_modified": false,
+  "byte_different_outputs": [],
+  "execution_output": {
+    "audit": "PASS",
+    "complete_occurrences": 39,
+    "unique_complete_captures": 33,
+    "duplicate_Q_occurrences": 6,
+    "labelled_records": 22,
+    "practice_or_unlabelled": 11,
+    "block_counts": {
+      "HELLO_post_familiarization": "5/5",
+      "Q_planned_first5": "4/5",
+      "Q_additional": "1/1",
+      "Q_all6": "5/6",
+      "YES_confirmed": "3/3",
+      "Y_confirmed": "7/7",
+      "Z_confirmed": "1/1"
+    },
+    "classifier_mean_ms": 194.9751515151515,
+    "request_to_display_mean_ms": 2140.0524848484847,
+    "formal_report_workbook_changed": false
+  },
+  "scope": "Historical analysis reproducibility only; no new captures."
+}

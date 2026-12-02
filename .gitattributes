@@ -1,0 +1,7 @@
+# Preserve uploaded bytes: source identity is checked with SHA256 manifests.
+# Do not silently convert CRLF/LF on checkout.
+* -text
+*.mp3 binary
+*.gz binary
+*.png binary
+*.jpg binary

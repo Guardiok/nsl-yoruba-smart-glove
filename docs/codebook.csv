@@ -1,0 +1,37 @@
+model_index,source_label,display_text,track,relative_audio_path,entry_type
+0,a,A,1,mp3/0001.mp3,letter
+1,b,B,2,mp3/0002.mp3,letter
+2,c,Ẹ,5,mp3/0005.mp3,letter
+3,d,D,3,mp3/0003.mp3,letter
+4,e,E,4,mp3/0004.mp3,letter
+5,f,F,6,mp3/0006.mp3,letter
+6,g,G,7,mp3/0007.mp3,letter
+7,good,Ó dára,26,mp3/0026.mp3,expression
+8,goodbye,Ó dàbọ̀,27,mp3/0027.mp3,expression
+9,h,H,9,mp3/0009.mp3,letter
+10,hello,Báwo ni?,28,mp3/0028.mp3,expression
+11,hungry,Ebi ń pa mí,29,mp3/0029.mp3,expression
+12,i,I,10,mp3/0010.mp3,letter
+13,j,J,11,mp3/0011.mp3,letter
+14,k,K,12,mp3/0012.mp3,letter
+15,l,L,13,mp3/0013.mp3,letter
+16,m,M,14,mp3/0014.mp3,letter
+17,me,Èmi,30,mp3/0030.mp3,expression
+18,n,N,15,mp3/0015.mp3,letter
+19,no,Rárá,31,mp3/0031.mp3,expression
+20,o,O,16,mp3/0016.mp3,letter
+21,p,P,18,mp3/0018.mp3,letter
+22,please,Ẹ jọ̀wọ́,32,mp3/0032.mp3,expression
+23,q,Gb,8,mp3/0008.mp3,letter
+24,r,R,19,mp3/0019.mp3,letter
+25,s,S,20,mp3/0020.mp3,letter
+26,sorry,Ẹ má bínú,33,mp3/0033.mp3,expression
+27,t,T,22,mp3/0022.mp3,letter
+28,u,U,23,mp3/0023.mp3,letter
+29,v, ,0,,space
+30,w,W,24,mp3/0024.mp3,letter
+31,x,Ọ,17,mp3/0017.mp3,letter
+32,y,Y,25,mp3/0025.mp3,letter
+33,yes,Bẹ́ẹ̀ ni,34,mp3/0034.mp3,expression
+34,you,Ìwọ,35,mp3/0035.mp3,expression
+35,z,Ṣ,21,mp3/0021.mp3,letter

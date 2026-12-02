@@ -1,0 +1,22 @@
+{
+  "status": "PASS",
+  "uploaded_application": {
+    "checked": 14,
+    "missing": [],
+    "changed": [],
+    "ok": true
+  },
+  "technical_resources": {
+    "checked": 84,
+    "missing": [],
+    "changed": [],
+    "ok": true
+  },
+  "model_sdk": {
+    "checked": 1336,
+    "missing": [],
+    "changed": [],
+    "ok": true
+  },
+  "scope": "File identity only; no physical test, flash or new recognition result."
+}
